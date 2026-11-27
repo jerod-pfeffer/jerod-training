@@ -837,6 +837,866 @@
           ]
         }
       }
+    },
+    {
+      "id": "2026-b2-font",
+      "name": "Block 2 · Strength",
+      "tag": "Block 2 of 5 · v14 · Road to Font",
+      "start": "2026-11-30",
+      "weeks": [
+        {
+          "n": 1,
+          "label": "Restart + test",
+          "focus": "First week back after Thanksgiving. Monday is a travel day: use Move day to put Board A on Tuesday and skip that week's first row. Wednesday is the 7-s hang test only; Saturday is the first max-hang session. Weigh in Tuesday morning to set the new baseline. No alcohol from here to the trip."
+        },
+        {
+          "n": 2,
+          "label": "Build",
+          "focus": "Max hangs at ~85% of the test load, Wednesday and Saturday. Board A 15–18 attempts on V7s and the V8. Squat and deadlift 5×3 at RPE 7. Power-endurance up to 3 rounds."
+        },
+        {
+          "n": 3,
+          "label": "Peak",
+          "focus": "Hardest week of the block. Board A 18–20 attempts with the V8 project in them. Add ~5 lb to max hangs if week 2 was clean. RPE 8 ceiling on the barbell, never grinding."
+        },
+        {
+          "n": 4,
+          "label": "Deload + test",
+          "focus": "Christmas week, Dec 21–27. Board halved at V5–V6, hangs two easy sets then the 7-s retest Saturday, lifts light. ~250 kcal deficit, Christmas Eve and Christmas Day at maintenance. Retest the four mobility baselines and write the checkpoints on the whiteboard."
+        }
+      ],
+      "intro": "Block 2 of five on the road to Fontainebleau — the strength block. It starts Mon Nov 30, with your first session Tue Dec 1 after Thanksgiving, and runs through Sun Dec 27. Max hangs replace repeaters, weighted pull-ups replace the lock-off ladder, squat and deadlift move to heavier triples, the Olympic lifts start from the floor, and Board B adds power-endurance. Easy rows in the garage replace the runs for the winter. November slipped, and that is fine: this is the fresh start. No alcohol from Dec 1 through the trip, the freezer meals cover lunch, and the deficit restarts at about 500 kcal. Target ≤ 192 by Dec 27. The full plan lives in the Road to Fontainebleau doc.",
+      "rules": [
+        "RPE 7 ceiling in weeks 1–2, RPE 8 in week 3. Never grind a rep.",
+        "Olympic lifts are governed by bar speed, not load. Add weight only after a session where every rep was snappy.",
+        "Max hangs are hard, not heavy: a clean 10 s with a little in reserve. Pulley tenderness the next morning → skip the next hang session.",
+        "Board attempts are counted. Sloppy attempts end the session. Full crimp stays off limit attempts.",
+        "Power-endurance on incut holds only; drop it at the first complaint from an elbow or pulley.",
+        "Four finger days a week is the ceiling. If Thursday fingers feel heavy, Wednesday's hangs were too much — cut them next week before touching the board.",
+        "No alcohol from Dec 1 through the trip.",
+        "The row is the first thing dropped when fatigue stacks. The stretching block is never dropped."
+      ],
+      "recovery": [
+        "Eating pattern: three meals — breakfast 60–90 min before the board on Mon and Thu (after lifting on Wed and Sat), lunch ~12:30, family dinner. Training days 2,400–2,600 kcal; row and rest days 2,200–2,400. Week 4 (deload) at a ~250 deficit, Christmas Eve and Day at maintenance.",
+        "Protein 165–190 g/day as three doses of 55–65 g, 4–6 hours apart. Short at a meal? Fage or a scoop of whey, not another tin of fish (one tin per meal, max).",
+        "Freezer meals: a 2-cup Souper Cubes block plus a 1-cup rice block and a fresh green vegetable is a complete lunch in 12 minutes. Recipes in the Freezer Meal Prep doc.",
+        "Where the deficit lives: lunch starch and fat. Never the protein, never dinner's social side. Weigh daily, judge the 7-day average; flat two weeks → 200 off lunch; falling faster than 1.25 lb/week → 200 back on.",
+        "Creatine 5 g daily in the morning water; vitamin D 2,000 IU with lunch. That's the whole supplement list.",
+        "Water: ~3 L on training days, ~2.5 L on row and rest days, coffee included. Pale-straw urine by mid-morning.",
+        "Sleep 7.5+ hours; caffeine cutoff ~1 pm.",
+        "Deficit tripwire: bar speed dying across sets two sessions running, or two flat board sessions in a row → eat 300 more at lunch for a week and drop the Sunday row first.",
+        "Warning signs that outrank the plan: sharp finger pain, pulley tenderness the morning after, medial elbow ache, overhead shoulder pinch, hamstring grab under the sit-bone, or low-back tightness past a day → drop that movement, keep easy volume, note it in the app."
+      ],
+      "tests": [
+        "Week 1 Wednesday: 7-s max hang load on 20 mm half crimp (bodyweight + X) — sets this block's loads",
+        "Week 4 Saturday: retest the 7-s load",
+        "Week 4: hardest send of the block",
+        "Week 4: 7-day average weight (target ≤ 192)",
+        "Week 4: the four mobility baselines — toe touch, straight-leg raise, 90/90 sit, board heel height"
+      ],
+      "week": [
+        "board_a",
+        "row",
+        "snatch",
+        "board_b",
+        "row",
+        "cj",
+        "row_rest"
+      ],
+      "dayTypes": {
+        "board_a": {
+          "label": "Board A + Lift A",
+          "kind": "climb",
+          "sessions": [
+            "tb2a",
+            "lifta"
+          ]
+        },
+        "row": {
+          "label": "Easy row",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ]
+        },
+        "snatch": {
+          "label": "Max hangs + Snatch day",
+          "kind": "lift",
+          "sessions": [
+            "hang",
+            "liftb"
+          ]
+        },
+        "board_b": {
+          "label": "Board B",
+          "kind": "climb",
+          "sessions": [
+            "tb2b"
+          ]
+        },
+        "cj": {
+          "label": "Max hangs + Clean & jerk",
+          "kind": "lift",
+          "sessions": [
+            "hang",
+            "liftc"
+          ]
+        },
+        "row_rest": {
+          "label": "Easy row or rest",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ],
+          "note": "Sunday's row is the first thing to drop if fatigue stacks. Keep the flexibility block either way."
+        }
+      },
+      "sessions": {
+        "tb2a": {
+          "title": "TB2 Session A",
+          "subtitle": "Monday limit · V7 projects + the V8",
+          "kind": "climb",
+          "duration": "75–90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing. Hip CARs join in Block 3.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Main (40–50 min)",
+              "items": [
+                {
+                  "name": "Board work",
+                  "byWeek": {
+                    "1": "15 attempts: 3–4 V7 projects, 2–4 attempts each, 3–5 min rest, plus up to 3 tries on the V8. First week back after the break — stop early if fingers feel cold or tweaky.",
+                    "2": "15–18 attempts: V7s and the V8 project. Count attempts in the note.",
+                    "3": "18–20 attempts: the V8 project and the V7s still open, 3–5 min between attempts. Hardest board week of the block.",
+                    "4": "6–8 problems at V5–V6. Half session, deload."
+                  },
+                  "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w"
+                },
+                {
+                  "name": "Stop rule",
+                  "detail": "End the session when attempts get sloppy. The last 20% of a board session is where fingers get bought and sold."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like for now; hands-free switches come in Block 3.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Dec 1. Week 4 (deload, Dec 21–27) at a ~250 deficit: 2,650–2,850, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Tue Dec 1, judge the 7-day average; target ≤ 192 by Dec 27."
+                },
+                {
+                  "name": "Before training",
+                  "detail": "Board mornings (Mon, Thu): breakfast 60–90 min before climbing — 2 egg bites or 3 eggs, Fage, fruit or oats; about 500 kcal and 40–55 g protein. 16 oz water with a pinch of salt and 5 g creatine on waking. Lift mornings: fasted with black coffee is fine, breakfast right after."
+                },
+                {
+                  "name": "Water",
+                  "detail": "~3 L (100 oz) of fluids on training days; coffee counts. Front-load it: 16 oz on waking, 16 oz during the session, a glass with each meal covers most of it. Check: pale-straw urine by mid-morning, and body weight after training within 1 lb of before — each lb down is 16 oz to replace. Not a performance booster beyond that; it is the floor for a 195 lb man at 6,100 ft, where dry air and altitude diuresis push losses up. Do not force water past clear urine."
+                },
+                {
+                  "name": "After the session",
+                  "detail": "Board days: a whey shake or 150 g Fage within the hour if breakfast was under 50 g protein. Lift days: breakfast within 60 min after, 500–600 kcal, 55–60 g protein."
+                },
+                {
+                  "name": "Lunch (~12:30–1:00) — the lever",
+                  "detail": "800–950 kcal · 55–65 g protein first. The freezer makes this easy: one 2-cup meal block (chili, curry, ragù) plus a 1-cup rice block on board and lift days, and a green vegetable blanched fresh. Short on protein? 100–150 g Fage. This is where the deficit lives — cut starch and fat here, never the protein. D3 2,000 IU with it."
+                },
+                {
+                  "name": "Family dinner",
+                  "detail": "1,000–1,200 kcal · 55–65 g protein first, whatever is served; carbs by feel; no seconds. Dinner stays social — the plan does not touch it beyond the protein rule. Breakfast covering a full dose means dinner no longer has to carry the day."
+                },
+                {
+                  "name": "Caffeine cutoff",
+                  "detail": "Nothing caffeinated after ~1 pm. The 7.5-hour sleep rule is the real recovery supplement, and it matters more in a deficit."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None from Dec 1 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                }
+              ]
+            }
+          ]
+        },
+        "lifta": {
+          "title": "Lift A",
+          "subtitle": "After climbing · press, shoulders, core",
+          "kind": "lift",
+          "duration": "~40 min",
+          "blocks": [
+            {
+              "title": "Low-grip pressing, hamstrings, and the core",
+              "items": [
+                {
+                  "name": "Push press",
+                  "sets": "4×3–5",
+                  "effort": "RPE 7",
+                  "detail": "Crisp dip-drive, no grinding lockouts.",
+                  "byWeek": {
+                    "3": "5×3 at RPE 7–8",
+                    "4": "3×3 light — deload"
+                  },
+                  "video": "https://www.youtube.com/watch?v=yklSQG1_Ovc",
+                  "load": true
+                },
+                {
+                  "name": "Ring dips / floor press",
+                  "sets": "3×6–10 · 3×5",
+                  "detail": "Alternate weeks. Floor press off the platform is the heavier option; ring dips keep the shoulder honest.",
+                  "byWeek": {
+                    "1": "Ring dips 3×6–10",
+                    "2": "Floor press 3×5 at RPE 7",
+                    "3": "Ring dips 3×8–10, tempo 3-1-3",
+                    "4": "2 easy sets of dips — deload"
+                  },
+                  "video": "https://www.youtube.com/watch?v=RFODjZQos8E",
+                  "load": true
+                },
+                {
+                  "name": "Turkish get-up",
+                  "sets": "2×2/side",
+                  "effort": "Moderate bell",
+                  "detail": "Slow, every position owned. Go up a bell size only if every rep was smooth last week.",
+                  "video": "https://www.youtube.com/watch?v=0bWRPC49-KI",
+                  "load": true
+                },
+                {
+                  "name": "Ring hamstring curls",
+                  "sets": "3×6–10",
+                  "detail": "3–4 s eccentric. The heel-hook engine.",
+                  "video": "https://www.youtube.com/watch?v=0xH1Z4flVOU"
+                },
+                {
+                  "name": "Hanging straight-leg raises",
+                  "sets": "3×3–6",
+                  "detail": "The progression from Block 1's knee raises: legs straight, slow, no swing. Finish a set with knee raises if form goes.",
+                  "video": "https://www.youtube.com/watch?v=G6a5267YpHM"
+                },
+                {
+                  "name": "Tuck L-sit",
+                  "sets": "3×8–12 s",
+                  "detail": "Hands on two heavy kettlebell handles; shoulders pressed down. Feet off the floor now if Block 1's holds were solid.",
+                  "video": "https://www.youtube.com/watch?v=HxDP7SqggpI"
+                },
+                {
+                  "name": "Reverse wrist curls + light curls",
+                  "sets": "3×15 · 2×12",
+                  "effort": "Light",
+                  "detail": "Elbow insurance, every Monday through the trip.",
+                  "video": "https://www.youtube.com/watch?v=R0c6I3HwT94"
+                },
+                {
+                  "name": "Band face pulls",
+                  "sets": "2×15",
+                  "effort": "Light",
+                  "detail": "Elbows high and wide.",
+                  "video": "https://www.youtube.com/watch?v=Wq-Td9UXRK8"
+                }
+              ]
+            }
+          ]
+        },
+        "row": {
+          "title": "Easy row",
+          "subtitle": "In the garage · conversational · headphones on",
+          "kind": "run",
+          "duration": "20–40 min",
+          "blocks": [
+            {
+              "title": "",
+              "items": [
+                {
+                  "name": "Pace",
+                  "detail": "Genuinely conversational — you could talk in full sentences. Aerobic base, recovery circulation, fat loss, and the warm-up for the flexibility block. Ignore the split; easy is the whole point.",
+                  "byWeek": {
+                    "1": "20–30 min",
+                    "2": "30–35 min",
+                    "3": "30–40 min",
+                    "4": "20–30 min, unchanged effort"
+                  }
+                },
+                {
+                  "name": "Settings",
+                  "detail": "Stroke rate 18–22 per minute, damper 3–5. A heavier damper loads the back more and the heart less — not what this session is for."
+                },
+                {
+                  "name": "Grip",
+                  "detail": "Hook the handle loosely with the fingers, thumbs relaxed, wrists flat. Never squeeze — the forearms belong to the board."
+                },
+                {
+                  "name": "Stroke",
+                  "detail": "Legs, then lean back slightly, then arms; arms, body, then legs on the way back. Push through the heels, finish with the handle at the lower ribs, shoulders down."
+                },
+                {
+                  "name": "Harder pulls (Fri & Sun only)",
+                  "sets": "4–6 × 15 s",
+                  "detail": "At the end of Friday and Sunday rows: 15 s at rate 26–28 with real power, then 1–2 min easy. Never before a board morning — skip them if tomorrow is Board A."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · row or rest day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "Block 2: 2,200–2,400 kcal · 165–190 g protein in three meals. Lower than training days by about the size of the lunch starch; same three protein doses. Week 4 (deload) at a ~250 deficit: 2,450–2,650."
+                },
+                {
+                  "name": "Before",
+                  "detail": "Fasted is fine for an easy row. Water with a pinch of salt and 5 g creatine as usual — creatine is daily, rest days included."
+                },
+                {
+                  "name": "Water",
+                  "detail": "~2.5 L (85 oz) of fluids; coffee counts. Same checks: pale-straw urine, glass with each meal. Thirst is a reliable guide on easy days — the target exists because a dry climate blunts it."
+                },
+                {
+                  "name": "Meals",
+                  "detail": "Breakfast after the row, 500–600 kcal, 55–60 g protein (egg bites and Fage work). Lunch ~12:30, 55–65 g protein, vegetables, small or no starch — a 2-cup freezer block without the rice block. Dinner: protein first, 55–65 g, no seconds."
+                },
+                {
+                  "name": "Fish",
+                  "detail": "Keep the two fish dinners a week; salmon, trout, or sardines cover omega-3 without a capsule."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip. Rest days are where the habit used to live; sparkling water or an NA IPA with dinner."
+                }
+              ]
+            }
+          ]
+        },
+        "flex": {
+          "title": "Flexibility block",
+          "subtitle": "After the row · the starting three",
+          "kind": "mobility",
+          "duration": "8–10 min",
+          "blocks": [
+            {
+              "title": "Every session · same three, same order",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "60 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "60 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like for now; hands-free switches come in Block 3.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 2×10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "How this block works",
+              "items": [
+                {
+                  "name": "Learn three, not nine",
+                  "detail": "Watch each video once in Week 1, about five minutes in all. After that the descriptions are enough. Tuesday, Friday and Sunday after the row, plus short versions after Board A and both lifts: the same three every time, so they are automatic by Christmas."
+                },
+                {
+                  "name": "Effort",
+                  "detail": "6/10: a clear pull, no shaking, you can talk. A sharp front-of-hip pinch or pain behind the knee ends that stretch for the day. Never deloads."
+                },
+                {
+                  "name": "Next block",
+                  "detail": "Block 3 adds the frog and hands-free 90/90 switches. Block 4 adds pigeon and a strap hamstring stretch."
+                }
+              ]
+            }
+          ]
+        },
+        "hang": {
+          "title": "Max hangs",
+          "subtitle": "Finger strength · fresh, after the warm-up, before the barbell",
+          "kind": "climb",
+          "duration": "15–20 min",
+          "blocks": [
+            {
+              "title": "Week 1 Wednesday · load test",
+              "items": [
+                {
+                  "name": "7-second load test",
+                  "sets": "1 test",
+                  "detail": "20 mm edge, half crimp, weight belt or pulley. After the warm-up and 2–3 easy hangs, hang 7 s at bodyweight, then add 5–10 lb per attempt with 3 min rest. Stop at the last load you held a clean 7 s — no shrug, no finger creep. Log the added load (bodyweight + X). Test day is test only; the max-hang sets start Saturday.",
+                  "video": "https://www.youtube.com/watch?v=P6F-vEE0D9w",
+                  "load": true
+                }
+              ]
+            },
+            {
+              "title": "Protocol",
+              "items": [
+                {
+                  "name": "Max hangs",
+                  "sets": "5 × 10 s",
+                  "effort": "~85% of the test load",
+                  "detail": "20 mm half crimp, 3 min rest between sets. Each hang should feel hard but crisp, with a couple of seconds in reserve.",
+                  "byWeek": {
+                    "1": "Saturday only: 5 × 10 s at ~85% of Wednesday's test load, 3 min rest.",
+                    "2": "5 × 10 s at ~85% of the test load, Wednesday and Saturday.",
+                    "3": "5 × 10 s; add ~5 lb if all five sets were clean in both week-2 sessions.",
+                    "4": "Wednesday: 2 easy sets at ~70%. Saturday: retest the 7-s load and log it."
+                  },
+                  "video": "https://www.youtube.com/watch?v=Diof9qjYIH8",
+                  "load": true
+                },
+                {
+                  "name": "Open-hand",
+                  "sets": "2 × 10 s",
+                  "effort": "Bodyweight",
+                  "detail": "Three-finger drag on a 30 mm edge, 2 min rest. Font strength starts here.",
+                  "byWeek": {
+                    "4": "1 easy set"
+                  }
+                },
+                {
+                  "name": "Form",
+                  "detail": "Scaps set, elbows soft, hips quiet. A set that ends with finger creep or a shrug is the last set of the day."
+                }
+              ]
+            },
+            {
+              "title": "Two rules that keep this safe",
+              "items": [
+                {
+                  "name": "Hard, not heavy",
+                  "detail": "If a set takes everything you have, the load is too high — take 5 lb off next session."
+                },
+                {
+                  "name": "Sore next morning?",
+                  "detail": "Pulley tenderness that survives the night → skip the next hang session, keep board volume easy. Twice in a block → drop the Saturday hangs."
+                },
+                {
+                  "name": "Equipment",
+                  "detail": "A portable hangboard over the SML-2C pull-up bar works until the wall-mounted one is up. Weight belt or a loading pin with plates."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Dec 1. Week 4 (deload, Dec 21–27) at a ~250 deficit: 2,650–2,850, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Tue Dec 1, judge the 7-day average; target ≤ 192 by Dec 27."
+                },
+                {
+                  "name": "Before training",
+                  "detail": "Board mornings (Mon, Thu): breakfast 60–90 min before climbing — 2 egg bites or 3 eggs, Fage, fruit or oats; about 500 kcal and 40–55 g protein. 16 oz water with a pinch of salt and 5 g creatine on waking. Lift mornings: fasted with black coffee is fine, breakfast right after."
+                },
+                {
+                  "name": "Water",
+                  "detail": "~3 L (100 oz) of fluids on training days; coffee counts. Front-load it: 16 oz on waking, 16 oz during the session, a glass with each meal covers most of it. Check: pale-straw urine by mid-morning, and body weight after training within 1 lb of before — each lb down is 16 oz to replace. Not a performance booster beyond that; it is the floor for a 195 lb man at 6,100 ft, where dry air and altitude diuresis push losses up. Do not force water past clear urine."
+                },
+                {
+                  "name": "After the session",
+                  "detail": "Board days: a whey shake or 150 g Fage within the hour if breakfast was under 50 g protein. Lift days: breakfast within 60 min after, 500–600 kcal, 55–60 g protein."
+                },
+                {
+                  "name": "Lunch (~12:30–1:00) — the lever",
+                  "detail": "800–950 kcal · 55–65 g protein first. The freezer makes this easy: one 2-cup meal block (chili, curry, ragù) plus a 1-cup rice block on board and lift days, and a green vegetable blanched fresh. Short on protein? 100–150 g Fage. This is where the deficit lives — cut starch and fat here, never the protein. D3 2,000 IU with it."
+                },
+                {
+                  "name": "Family dinner",
+                  "detail": "1,000–1,200 kcal · 55–65 g protein first, whatever is served; carbs by feel; no seconds. Dinner stays social — the plan does not touch it beyond the protein rule. Breakfast covering a full dose means dinner no longer has to carry the day."
+                },
+                {
+                  "name": "Caffeine cutoff",
+                  "detail": "Nothing caffeinated after ~1 pm. The 7.5-hour sleep rule is the real recovery supplement, and it matters more in a deficit."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None from Dec 1 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                }
+              ]
+            }
+          ]
+        },
+        "liftb": {
+          "title": "Lift B · Snatch day",
+          "subtitle": "Fresh legs · straps on everything to spare the forearms for Thursday",
+          "kind": "lift",
+          "duration": "~60 min",
+          "blocks": [
+            {
+              "title": "Barbell warm-up",
+              "items": [
+                {
+                  "name": "Dowel / empty-bar pass-throughs",
+                  "sets": "2×10",
+                  "video": "https://www.youtube.com/watch?v=6AZ6lW2TNGM"
+                },
+                {
+                  "name": "Empty-bar overhead squat",
+                  "sets": "2×5",
+                  "detail": "Assessment and mobility in one. Expect it to feel awful in Week 1 and noticeably better by Week 4.",
+                  "video": "https://www.youtube.com/watch?v=m_fvfJi94D8"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power snatch",
+                  "sets": "6×2",
+                  "effort": "Bar speed",
+                  "detail": "From the floor now. Every rep snappy; a press-out means the weight stays put. If the floor start feels off after the break, use the hang for week 1.",
+                  "byWeek": {
+                    "1": "From the floor, light. 6×2.",
+                    "2": "Small add only if every rep was snappy. 6×2.",
+                    "3": "5×2 at the block's best snappy load.",
+                    "4": "4×2 light — technique."
+                  },
+                  "video": "https://www.youtube.com/watch?v=ydHHsju1-Nc",
+                  "load": true
+                },
+                {
+                  "name": "Snatch balance or overhead squat",
+                  "sets": "3×3",
+                  "effort": "Empty bar → light",
+                  "detail": "Loaded shoulder, hip, and ankle mobility disguised as a lift.",
+                  "video": "https://www.youtube.com/watch?v=8KKQTdnxWso",
+                  "load": true
+                },
+                {
+                  "name": "Back squat",
+                  "sets": "5×3",
+                  "effort": "RPE 6→8",
+                  "detail": "Strength block: heavier triples. Never grind a rep.",
+                  "byWeek": {
+                    "1": "5×3 @ RPE 6 — re-entry week",
+                    "2": "5×3 @ RPE 7",
+                    "3": "5×3 @ RPE 7–8",
+                    "4": "3×3 light"
+                  },
+                  "video": "https://www.youtube.com/watch?v=Akd5xmZlsvg",
+                  "load": true
+                },
+                {
+                  "name": "Romanian deadlift — straps",
+                  "sets": "3×5",
+                  "effort": "RPE 7",
+                  "detail": "3-second lowering to your deepest flat-back range.",
+                  "byWeek": {
+                    "4": "2×5 light"
+                  },
+                  "video": "https://www.youtube.com/watch?v=_U9KjljQyd0",
+                  "load": true
+                },
+                {
+                  "name": "Rear-foot-elevated split squat",
+                  "sets": "2×8/leg",
+                  "effort": "Goblet, moderate",
+                  "detail": "Back foot on a box or the bench, front shin vertical. Single-leg strength and the hip-flexor length a high step needs.",
+                  "byWeek": {
+                    "4": "1×8/leg light"
+                  },
+                  "video": "https://www.youtube.com/watch?v=2C-uNgKwPLE",
+                  "load": true
+                },
+                {
+                  "name": "Kettlebell swings",
+                  "sets": "3×10",
+                  "effort": "Heavy, crisp",
+                  "detail": "Hips snap, arms relax. Hook the handle loosely.",
+                  "weeks": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "video": "https://www.youtube.com/watch?v=S27tbl_yP3E",
+                  "load": true
+                },
+                {
+                  "name": "Hollow hold + side plank",
+                  "sets": "3×15–25 s · 2×40 s",
+                  "detail": "The hollow is the foundation under both the L-sit and the front lever. Side plank: youtu.be/JFBx8cpLRTw",
+                  "video": "https://www.youtube.com/watch?v=x8xSTaaMmuY"
+                }
+              ]
+            },
+            {
+              "title": "Cooldown (5 min)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            }
+          ]
+        },
+        "tb2b": {
+          "title": "TB2 Session B",
+          "subtitle": "Thursday volume + power-endurance",
+          "kind": "climb",
+          "duration": "75–90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "Same as Monday",
+                  "detail": "RowErg 5 min · shoulders/wrists/fingers · dynamic hip block · V0–V1 jugs then V2 → V3 → V4 mini-pyramid.",
+                  "video": "https://www.youtube.com/watch?v=T_-kvmqCzbs"
+                }
+              ]
+            },
+            {
+              "title": "Volume pyramid (30–40 min)",
+              "items": [
+                {
+                  "name": "Pyramid",
+                  "detail": "Rest 2–3 min between problems. Precise feet, hip turn-in, breathing.",
+                  "byWeek": {
+                    "1": "V4 ×4 · V5 ×3 · V6 ×2",
+                    "2": "V4 ×4 · V5 ×4 · V6 ×2",
+                    "3": "V4 ×4 · V5 ×4 · V6 ×3",
+                    "4": "V3 ×3 · V4 ×2 · V5 ×1 — half session"
+                  },
+                  "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w"
+                }
+              ]
+            },
+            {
+              "title": "Finish (~20 min)",
+              "items": [
+                {
+                  "name": "Power-endurance 3×3",
+                  "detail": "Three problems at V4 back-to-back with no rest, then 3–4 min rest = one round. Incut holds only, never crimps. Drop it the moment an elbow or pulley speaks up.",
+                  "byWeek": {
+                    "1": "2 rounds",
+                    "2": "3 rounds",
+                    "3": "3 rounds, hardest problems V5",
+                    "4": "None — deload"
+                  }
+                },
+                {
+                  "name": "Two or three heel-hook problems",
+                  "detail": "Problems at V3–V5 that need a heel hook — climbing, not a drill, so the hip range the stretching is buying gets used on the wall."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Dec 1. Week 4 (deload, Dec 21–27) at a ~250 deficit: 2,650–2,850, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Tue Dec 1, judge the 7-day average; target ≤ 192 by Dec 27."
+                },
+                {
+                  "name": "Before training",
+                  "detail": "Board mornings (Mon, Thu): breakfast 60–90 min before climbing — 2 egg bites or 3 eggs, Fage, fruit or oats; about 500 kcal and 40–55 g protein. 16 oz water with a pinch of salt and 5 g creatine on waking. Lift mornings: fasted with black coffee is fine, breakfast right after."
+                },
+                {
+                  "name": "Water",
+                  "detail": "~3 L (100 oz) of fluids on training days; coffee counts. Front-load it: 16 oz on waking, 16 oz during the session, a glass with each meal covers most of it. Check: pale-straw urine by mid-morning, and body weight after training within 1 lb of before — each lb down is 16 oz to replace. Not a performance booster beyond that; it is the floor for a 195 lb man at 6,100 ft, where dry air and altitude diuresis push losses up. Do not force water past clear urine."
+                },
+                {
+                  "name": "After the session",
+                  "detail": "Board days: a whey shake or 150 g Fage within the hour if breakfast was under 50 g protein. Lift days: breakfast within 60 min after, 500–600 kcal, 55–60 g protein."
+                },
+                {
+                  "name": "Lunch (~12:30–1:00) — the lever",
+                  "detail": "800–950 kcal · 55–65 g protein first. The freezer makes this easy: one 2-cup meal block (chili, curry, ragù) plus a 1-cup rice block on board and lift days, and a green vegetable blanched fresh. Short on protein? 100–150 g Fage. This is where the deficit lives — cut starch and fat here, never the protein. D3 2,000 IU with it."
+                },
+                {
+                  "name": "Family dinner",
+                  "detail": "1,000–1,200 kcal · 55–65 g protein first, whatever is served; carbs by feel; no seconds. Dinner stays social — the plan does not touch it beyond the protein rule. Breakfast covering a full dose means dinner no longer has to carry the day."
+                },
+                {
+                  "name": "Caffeine cutoff",
+                  "detail": "Nothing caffeinated after ~1 pm. The 7.5-hour sleep rule is the real recovery supplement, and it matters more in a deficit."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None from Dec 1 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                }
+              ]
+            }
+          ]
+        },
+        "liftc": {
+          "title": "Lift C · Clean & jerk day",
+          "subtitle": "Grip, pull, and power · farthest from both board sessions",
+          "kind": "lift",
+          "duration": "~60 min",
+          "blocks": [
+            {
+              "title": "Barbell warm-up",
+              "items": [
+                {
+                  "name": "Pass-throughs",
+                  "sets": "2×10",
+                  "video": "https://www.youtube.com/watch?v=6AZ6lW2TNGM"
+                },
+                {
+                  "name": "Front-rack stretch",
+                  "sets": "2×30 s",
+                  "detail": "Elbows up, bar in the fingertips.",
+                  "video": "https://www.youtube.com/watch?v=RknkVzeNYfs"
+                },
+                {
+                  "name": "Empty-bar high pulls",
+                  "sets": "2×5",
+                  "video": "https://www.youtube.com/watch?v=9WRp0a5hcb0"
+                },
+                {
+                  "name": "Empty-bar jerk drill",
+                  "sets": "2×3",
+                  "detail": "Dip, drive, punch under. Groove the split (or power) jerk before load goes on.",
+                  "video": "https://www.youtube.com/watch?v=2GPA-cjUFnA"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power clean + jerk",
+                  "sets": "6×(2+1)",
+                  "effort": "Bar speed",
+                  "detail": "From the floor now. Fast elbows, no forward press-out on the jerk. No straps on cleans.",
+                  "byWeek": {
+                    "1": "From the floor, light. 6×(2+1).",
+                    "2": "Small add only if every rep was crisp. 6×(2+1).",
+                    "3": "5×(2+1) at the block's best crisp load.",
+                    "4": "4×(1+1) light — technique."
+                  },
+                  "video": "https://www.youtube.com/watch?v=YG8M_-11C2A",
+                  "load": true
+                },
+                {
+                  "name": "Deadlift",
+                  "sets": "5×3",
+                  "effort": "RPE 6→8",
+                  "detail": "Heavier triples, crisp off the floor. A deadlift that rounds is a deadlift that stops.",
+                  "byWeek": {
+                    "1": "5×3 @ RPE 6",
+                    "2": "5×3 @ RPE 7",
+                    "3": "5×3 @ RPE 7–8",
+                    "4": "2×3 light"
+                  },
+                  "video": "https://www.youtube.com/watch?v=E9hLcC8ZrmA",
+                  "load": true
+                },
+                {
+                  "name": "Weighted pull-ups",
+                  "sets": "5×3–5",
+                  "detail": "Replaces the lock-off ladder. Belt or a dumbbell between the feet. Add 5 lb when all five sets reach 5 reps. Inner-elbow ache = bodyweight only that day.",
+                  "byWeek": {
+                    "1": "5×3 at bodyweight + 5–10 lb",
+                    "2": "5×3–5; add 5 lb when every set hits 5",
+                    "3": "5×3–5, plus one set of 5-s lock-offs at 90°",
+                    "4": "2 easy sets at bodyweight"
+                  },
+                  "video": "https://www.youtube.com/watch?v=YMczTz-_mvo",
+                  "load": true
+                },
+                {
+                  "name": "Tuck front lever",
+                  "sets": "3×5–8 s",
+                  "detail": "Rings or bar. Scaps depressed, hips at hand height.",
+                  "byWeek": {
+                    "3": "4 sets, opening the tuck toward advanced tuck",
+                    "4": "2 easy holds"
+                  },
+                  "video": "https://www.youtube.com/watch?v=_qNRNyI3qxM"
+                },
+                {
+                  "name": "KB snatch + suitcase carry",
+                  "sets": "3×5/side · 3×40 yd/side",
+                  "effort": "Moderate",
+                  "detail": "KB snatch first, then a heavy single-bell suitcase carry — resist the lean, hips level. Farmer carry: youtu.be/G-_FYQfur9w · suitcase: youtu.be/SXf6ePnQMJ8",
+                  "video": "https://www.youtube.com/watch?v=eol1NclZoTI",
+                  "load": true
+                },
+                {
+                  "name": "Ring YTWs",
+                  "sets": "2×10",
+                  "effort": "Light",
+                  "detail": "Shoulder care.",
+                  "video": "https://www.youtube.com/watch?v=bur6Zh3q3jo"
+                }
+              ]
+            },
+            {
+              "title": "Post-lift (5 min)",
+              "items": [
+                {
+                  "name": "90/90 hold",
+                  "sets": "45 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like for now; hands-free switches come in Block 3.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }
