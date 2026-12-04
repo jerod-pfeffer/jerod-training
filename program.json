@@ -841,43 +841,44 @@
     {
       "id": "2026-b2-font",
       "name": "Block 2 · Strength",
-      "tag": "Block 2 of 5 · v14 · Road to Font",
+      "tag": "Block 2 of 5 · v15 · Road to Font",
       "start": "2026-11-30",
       "weeks": [
         {
           "n": 1,
-          "label": "Restart + test",
-          "focus": "First week back after Thanksgiving. Monday is a travel day: use Move day to put Board A on Tuesday and skip that week's first row. Wednesday is the 7-s hang test only; Saturday is the first max-hang session. Weigh in Tuesday morning to set the new baseline. No alcohol from here to the trip."
+          "label": "Soft start",
+          "focus": "The official start is Saturday, Dec 5. Monday to Friday don't count: skip them or keep them easy. Saturday: the clean & jerk session, light, no hangs. Sunday: easy row and the three stretches. Weigh in Saturday morning; it is Day 1 of the nutrition log. No alcohol from Dec 5 through the trip."
         },
         {
           "n": 2,
+          "label": "Restart + test",
+          "focus": "First full week. Board A: 15 attempts on the V7s with up to 3 tries on the V8; stop early if fingers feel cold or tweaky. Wednesday is the 7-s hang test only; Saturday is the first max-hang session. Squat and deadlift 5×3 at RPE 6."
+        },
+        {
+          "n": 3,
           "label": "Build",
           "focus": "Max hangs at ~85% of the test load, Wednesday and Saturday. Board A 15–18 attempts on V7s and the V8. Squat and deadlift 5×3 at RPE 7. Power-endurance up to 3 rounds."
         },
         {
-          "n": 3,
-          "label": "Peak",
-          "focus": "Hardest week of the block. Board A 18–20 attempts with the V8 project in them. Add ~5 lb to max hangs if week 2 was clean. RPE 8 ceiling on the barbell, never grinding."
-        },
-        {
           "n": 4,
-          "label": "Deload + test",
-          "focus": "Christmas week, Dec 21–27. Board halved at V5–V6, hangs two easy sets then the 7-s retest Saturday, lifts light. ~250 kcal deficit, Christmas Eve and Christmas Day at maintenance. Retest the four mobility baselines and write the checkpoints on the whiteboard."
+          "label": "Peak · Christmas week",
+          "focus": "Dec 21–27, a full training week by choice; Thanksgiving was the rest week. Hardest week of the block: Board A 18–20 attempts with the V8 project in them, ~5 lb more on the max hangs if week 3 was clean, RPE 8 ceiling on the barbell. Christmas Day is a row day: take it off. If Christmas Eve's Board B doesn't happen, skip it rather than doubling up. Christmas Eve and Christmas Day at maintenance calories. Sunday: write the hardest send of the block and the 7-day average on the whiteboard."
         }
       ],
-      "intro": "Block 2 of five on the road to Fontainebleau — the strength block. It starts Mon Nov 30, with your first session Tue Dec 1 after Thanksgiving, and runs through Sun Dec 27. Max hangs replace repeaters, weighted pull-ups replace the lock-off ladder, squat and deadlift move to heavier triples, the Olympic lifts start from the floor, and Board B adds power-endurance. Easy rows in the garage replace the runs for the winter. November slipped, and that is fine: this is the fresh start. No alcohol from Dec 1 through the trip, the freezer meals cover lunch, and the deficit restarts at about 500 kcal. Target ≤ 192 by Dec 27. The full plan lives in the Road to Fontainebleau doc.",
+      "intro": "Block 2 of five on the road to Fontainebleau — the strength block. It runs Mon Nov 30 – Sun Dec 27 on the calendar; the official start is Sat Dec 5, and Christmas week is a full training week because Thanksgiving was the rest. Max hangs replace repeaters, weighted pull-ups replace the lock-off ladder, squat and deadlift move to heavier triples, the Olympic lifts start from the floor, and Board B adds power-endurance. Easy rows in the garage replace the runs for the winter. November slipped, and that is fine: this is the fresh start. No alcohol from Dec 5 through the trip, the freezer meals cover lunch, and the deficit restarts at about 500 kcal. Target ≤ 192 by Dec 27. The full plan lives in the Road to Fontainebleau doc.",
       "rules": [
-        "RPE 7 ceiling in weeks 1–2, RPE 8 in week 3. Never grind a rep.",
+        "RPE 7 ceiling in weeks 1–3, RPE 8 in week 4. Never grind a rep.",
+        "No deload this block: Thanksgiving was the rest week, and the next deload is Block 3's week 4 (Jan 18–24). A tripwire means deload now, not on the calendar: pulley tenderness the morning after twice, bar speed dying two sessions running, or two flat board sessions in a row.",
         "Olympic lifts are governed by bar speed, not load. Add weight only after a session where every rep was snappy.",
         "Max hangs are hard, not heavy: a clean 10 s with a little in reserve. Pulley tenderness the next morning → skip the next hang session.",
         "Board attempts are counted. Sloppy attempts end the session. Full crimp stays off limit attempts.",
         "Power-endurance on incut holds only; drop it at the first complaint from an elbow or pulley.",
         "Four finger days a week is the ceiling. If Thursday fingers feel heavy, Wednesday's hangs were too much — cut them next week before touching the board.",
-        "No alcohol from Dec 1 through the trip.",
+        "No alcohol from Dec 5 through the trip.",
         "The row is the first thing dropped when fatigue stacks. The stretching block is never dropped."
       ],
       "recovery": [
-        "Eating pattern: three meals — breakfast 60–90 min before the board on Mon and Thu (after lifting on Wed and Sat), lunch ~12:30, family dinner. Training days 2,400–2,600 kcal; row and rest days 2,200–2,400. Week 4 (deload) at a ~250 deficit, Christmas Eve and Day at maintenance.",
+        "Eating pattern: three meals — breakfast 60–90 min before the board on Mon and Thu (after lifting on Wed and Sat), lunch ~12:30, family dinner. Training days 2,400–2,600 kcal; row and rest days 2,200–2,400. No deload week this block; Christmas Eve and Christmas Day at maintenance.",
         "Protein 165–190 g/day as three doses of 55–65 g, 4–6 hours apart. Short at a meal? Fage or a scoop of whey, not another tin of fish (one tin per meal, max).",
         "Freezer meals: a 2-cup Souper Cubes block plus a 1-cup rice block and a fresh green vegetable is a complete lunch in 12 minutes. Recipes in the Freezer Meal Prep doc.",
         "Where the deficit lives: lunch starch and fat. Never the protein, never dinner's social side. Weigh daily, judge the 7-day average; flat two weeks → 200 off lunch; falling faster than 1.25 lb/week → 200 back on.",
@@ -888,11 +889,10 @@
         "Warning signs that outrank the plan: sharp finger pain, pulley tenderness the morning after, medial elbow ache, overhead shoulder pinch, hamstring grab under the sit-bone, or low-back tightness past a day → drop that movement, keep easy volume, note it in the app."
       ],
       "tests": [
-        "Week 1 Wednesday: 7-s max hang load on 20 mm half crimp (bodyweight + X) — sets this block's loads",
-        "Week 4 Saturday: retest the 7-s load",
-        "Week 4: hardest send of the block",
+        "Week 2 Wednesday (Dec 9): 7-s max hang load on 20 mm half crimp (bodyweight + X), which sets this block's loads",
+        "Week 4 Sunday: hardest send of the block",
         "Week 4: 7-day average weight (target ≤ 192)",
-        "Week 4: the four mobility baselines — toe touch, straight-leg raise, 90/90 sit, board heel height"
+        "The hang retest and the four mobility baselines move to Block 3's deload week (Jan 18–24)"
       ],
       "week": [
         "board_a",
@@ -991,9 +991,9 @@
                   "name": "Board work",
                   "byWeek": {
                     "1": "15 attempts: 3–4 V7 projects, 2–4 attempts each, 3–5 min rest, plus up to 3 tries on the V8. First week back after the break — stop early if fingers feel cold or tweaky.",
-                    "2": "15–18 attempts: V7s and the V8 project. Count attempts in the note.",
-                    "3": "18–20 attempts: the V8 project and the V7s still open, 3–5 min between attempts. Hardest board week of the block.",
-                    "4": "6–8 problems at V5–V6. Half session, deload."
+                    "2": "15 attempts: 3–4 V7 projects, 2–4 attempts each, 3–5 min rest, plus up to 3 tries on the V8. First week back after the break — stop early if fingers feel cold or tweaky.",
+                    "3": "15–18 attempts: V7s and the V8 project. Count attempts in the note.",
+                    "4": "18–20 attempts: the V8 project and the V7s still open, 3–5 min between attempts. Hardest board week of the block."
                   },
                   "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w"
                 },
@@ -1025,7 +1025,7 @@
               "items": [
                 {
                   "name": "Daily target",
-                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Dec 1. Week 4 (deload, Dec 21–27) at a ~250 deficit: 2,650–2,850, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Tue Dec 1, judge the 7-day average; target ≤ 192 by Dec 27."
+                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Sat Dec 5, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Sat Dec 5, judge the 7-day average; target ≤ 192 by Dec 27."
                 },
                 {
                   "name": "Before training",
@@ -1053,7 +1053,7 @@
                 },
                 {
                   "name": "Alcohol",
-                  "detail": "None from Dec 1 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                  "detail": "None from Dec 5 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
                 }
               ]
             }
@@ -1074,8 +1074,7 @@
                   "effort": "RPE 7",
                   "detail": "Crisp dip-drive, no grinding lockouts.",
                   "byWeek": {
-                    "3": "5×3 at RPE 7–8",
-                    "4": "3×3 light — deload"
+                    "4": "5×3 at RPE 7–8"
                   },
                   "video": "https://www.youtube.com/watch?v=yklSQG1_Ovc",
                   "load": true
@@ -1086,9 +1085,9 @@
                   "detail": "Alternate weeks. Floor press off the platform is the heavier option; ring dips keep the shoulder honest.",
                   "byWeek": {
                     "1": "Ring dips 3×6–10",
-                    "2": "Floor press 3×5 at RPE 7",
-                    "3": "Ring dips 3×8–10, tempo 3-1-3",
-                    "4": "2 easy sets of dips — deload"
+                    "2": "Ring dips 3×6–10",
+                    "3": "Floor press 3×5 at RPE 7",
+                    "4": "Ring dips 3×8–10, tempo 3-1-3"
                   },
                   "video": "https://www.youtube.com/watch?v=RFODjZQos8E",
                   "load": true
@@ -1151,9 +1150,9 @@
                   "detail": "Genuinely conversational — you could talk in full sentences. Aerobic base, recovery circulation, fat loss, and the warm-up for the flexibility block. Ignore the split; easy is the whole point.",
                   "byWeek": {
                     "1": "20–30 min",
-                    "2": "30–35 min",
-                    "3": "30–40 min",
-                    "4": "20–30 min, unchanged effort"
+                    "2": "20–30 min",
+                    "3": "30–35 min",
+                    "4": "30–40 min"
                   }
                 },
                 {
@@ -1180,7 +1179,7 @@
               "items": [
                 {
                   "name": "Daily target",
-                  "detail": "Block 2: 2,200–2,400 kcal · 165–190 g protein in three meals. Lower than training days by about the size of the lunch starch; same three protein doses. Week 4 (deload) at a ~250 deficit: 2,450–2,650."
+                  "detail": "Block 2: 2,200–2,400 kcal · 165–190 g protein in three meals. Lower than training days by about the size of the lunch starch; same three protein doses."
                 },
                 {
                   "name": "Before",
@@ -1261,7 +1260,7 @@
           "duration": "15–20 min",
           "blocks": [
             {
-              "title": "Week 1 Wednesday · load test",
+              "title": "Week 2 Wednesday (Dec 9) · load test",
               "items": [
                 {
                   "name": "7-second load test",
@@ -1281,10 +1280,10 @@
                   "effort": "~85% of the test load",
                   "detail": "20 mm half crimp, 3 min rest between sets. Each hang should feel hard but crisp, with a couple of seconds in reserve.",
                   "byWeek": {
-                    "1": "Saturday only: 5 × 10 s at ~85% of Wednesday's test load, 3 min rest.",
-                    "2": "5 × 10 s at ~85% of the test load, Wednesday and Saturday.",
-                    "3": "5 × 10 s; add ~5 lb if all five sets were clean in both week-2 sessions.",
-                    "4": "Wednesday: 2 easy sets at ~70%. Saturday: retest the 7-s load and log it."
+                    "1": "No hangs this week. The official start is Saturday's clean & jerk session; hangs begin with Wednesday's 7-s test in week 2.",
+                    "2": "Wednesday: the 7-s load test only. Saturday: 5 × 10 s at ~85% of the test load, 3 min rest.",
+                    "3": "5 × 10 s at ~85% of the test load, Wednesday and Saturday.",
+                    "4": "5 × 10 s; add ~5 lb if all five sets were clean in both week-3 sessions."
                   },
                   "video": "https://www.youtube.com/watch?v=Diof9qjYIH8",
                   "load": true
@@ -1293,10 +1292,7 @@
                   "name": "Open-hand",
                   "sets": "2 × 10 s",
                   "effort": "Bodyweight",
-                  "detail": "Three-finger drag on a 30 mm edge, 2 min rest. Font strength starts here.",
-                  "byWeek": {
-                    "4": "1 easy set"
-                  }
+                  "detail": "Three-finger drag on a 30 mm edge, 2 min rest. Font strength starts here."
                 },
                 {
                   "name": "Form",
@@ -1326,7 +1322,7 @@
               "items": [
                 {
                   "name": "Daily target",
-                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Dec 1. Week 4 (deload, Dec 21–27) at a ~250 deficit: 2,650–2,850, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Tue Dec 1, judge the 7-day average; target ≤ 192 by Dec 27."
+                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Sat Dec 5, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Sat Dec 5, judge the 7-day average; target ≤ 192 by Dec 27."
                 },
                 {
                   "name": "Before training",
@@ -1354,7 +1350,7 @@
                 },
                 {
                   "name": "Alcohol",
-                  "detail": "None from Dec 1 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                  "detail": "None from Dec 5 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
                 }
               ]
             }
@@ -1392,9 +1388,9 @@
                   "detail": "From the floor now. Every rep snappy; a press-out means the weight stays put. If the floor start feels off after the break, use the hang for week 1.",
                   "byWeek": {
                     "1": "From the floor, light. 6×2.",
-                    "2": "Small add only if every rep was snappy. 6×2.",
-                    "3": "5×2 at the block's best snappy load.",
-                    "4": "4×2 light — technique."
+                    "2": "From the floor, light. 6×2.",
+                    "3": "Small add only if every rep was snappy. 6×2.",
+                    "4": "5×2 at the block's best snappy load."
                   },
                   "video": "https://www.youtube.com/watch?v=ydHHsju1-Nc",
                   "load": true
@@ -1414,9 +1410,9 @@
                   "detail": "Strength block: heavier triples. Never grind a rep.",
                   "byWeek": {
                     "1": "5×3 @ RPE 6 — re-entry week",
-                    "2": "5×3 @ RPE 7",
-                    "3": "5×3 @ RPE 7–8",
-                    "4": "3×3 light"
+                    "2": "5×3 @ RPE 6 — re-entry week",
+                    "3": "5×3 @ RPE 7",
+                    "4": "5×3 @ RPE 7–8"
                   },
                   "video": "https://www.youtube.com/watch?v=Akd5xmZlsvg",
                   "load": true
@@ -1426,9 +1422,6 @@
                   "sets": "3×5",
                   "effort": "RPE 7",
                   "detail": "3-second lowering to your deepest flat-back range.",
-                  "byWeek": {
-                    "4": "2×5 light"
-                  },
                   "video": "https://www.youtube.com/watch?v=_U9KjljQyd0",
                   "load": true
                 },
@@ -1437,9 +1430,6 @@
                   "sets": "2×8/leg",
                   "effort": "Goblet, moderate",
                   "detail": "Back foot on a box or the bench, front shin vertical. Single-leg strength and the hip-flexor length a high step needs.",
-                  "byWeek": {
-                    "4": "1×8/leg light"
-                  },
                   "video": "https://www.youtube.com/watch?v=2C-uNgKwPLE",
                   "load": true
                 },
@@ -1507,9 +1497,9 @@
                   "detail": "Rest 2–3 min between problems. Precise feet, hip turn-in, breathing.",
                   "byWeek": {
                     "1": "V4 ×4 · V5 ×3 · V6 ×2",
-                    "2": "V4 ×4 · V5 ×4 · V6 ×2",
-                    "3": "V4 ×4 · V5 ×4 · V6 ×3",
-                    "4": "V3 ×3 · V4 ×2 · V5 ×1 — half session"
+                    "2": "V4 ×4 · V5 ×3 · V6 ×2",
+                    "3": "V4 ×4 · V5 ×4 · V6 ×2",
+                    "4": "V4 ×4 · V5 ×4 · V6 ×3"
                   },
                   "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w"
                 }
@@ -1523,9 +1513,9 @@
                   "detail": "Three problems at V4 back-to-back with no rest, then 3–4 min rest = one round. Incut holds only, never crimps. Drop it the moment an elbow or pulley speaks up.",
                   "byWeek": {
                     "1": "2 rounds",
-                    "2": "3 rounds",
-                    "3": "3 rounds, hardest problems V5",
-                    "4": "None — deload"
+                    "2": "2 rounds",
+                    "3": "3 rounds",
+                    "4": "3 rounds, hardest problems V5"
                   }
                 },
                 {
@@ -1539,7 +1529,7 @@
               "items": [
                 {
                   "name": "Daily target",
-                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Dec 1. Week 4 (deload, Dec 21–27) at a ~250 deficit: 2,650–2,850, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Tue Dec 1, judge the 7-day average; target ≤ 192 by Dec 27."
+                  "detail": "Block 2: 2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. A ~500 kcal deficit, restarting Sat Dec 5, with Christmas Eve and Christmas Day at maintenance. Weigh daily from Sat Dec 5, judge the 7-day average; target ≤ 192 by Dec 27."
                 },
                 {
                   "name": "Before training",
@@ -1567,7 +1557,7 @@
                 },
                 {
                   "name": "Alcohol",
-                  "detail": "None from Dec 1 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                  "detail": "None from Dec 5 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
                 }
               ]
             }
@@ -1616,9 +1606,9 @@
                   "detail": "From the floor now. Fast elbows, no forward press-out on the jerk. No straps on cleans.",
                   "byWeek": {
                     "1": "From the floor, light. 6×(2+1).",
-                    "2": "Small add only if every rep was crisp. 6×(2+1).",
-                    "3": "5×(2+1) at the block's best crisp load.",
-                    "4": "4×(1+1) light — technique."
+                    "2": "From the floor, light. 6×(2+1).",
+                    "3": "Small add only if every rep was crisp. 6×(2+1).",
+                    "4": "5×(2+1) at the block's best crisp load."
                   },
                   "video": "https://www.youtube.com/watch?v=YG8M_-11C2A",
                   "load": true
@@ -1630,9 +1620,9 @@
                   "detail": "Heavier triples, crisp off the floor. A deadlift that rounds is a deadlift that stops.",
                   "byWeek": {
                     "1": "5×3 @ RPE 6",
-                    "2": "5×3 @ RPE 7",
-                    "3": "5×3 @ RPE 7–8",
-                    "4": "2×3 light"
+                    "2": "5×3 @ RPE 6",
+                    "3": "5×3 @ RPE 7",
+                    "4": "5×3 @ RPE 7–8"
                   },
                   "video": "https://www.youtube.com/watch?v=E9hLcC8ZrmA",
                   "load": true
@@ -1643,9 +1633,9 @@
                   "detail": "Replaces the lock-off ladder. Belt or a dumbbell between the feet. Add 5 lb when all five sets reach 5 reps. Inner-elbow ache = bodyweight only that day.",
                   "byWeek": {
                     "1": "5×3 at bodyweight + 5–10 lb",
-                    "2": "5×3–5; add 5 lb when every set hits 5",
-                    "3": "5×3–5, plus one set of 5-s lock-offs at 90°",
-                    "4": "2 easy sets at bodyweight"
+                    "2": "5×3 at bodyweight + 5–10 lb",
+                    "3": "5×3–5; add 5 lb when every set hits 5",
+                    "4": "5×3–5, plus one set of 5-s lock-offs at 90°"
                   },
                   "video": "https://www.youtube.com/watch?v=YMczTz-_mvo",
                   "load": true
@@ -1655,8 +1645,7 @@
                   "sets": "3×5–8 s",
                   "detail": "Rings or bar. Scaps depressed, hips at hand height.",
                   "byWeek": {
-                    "3": "4 sets, opening the tuck toward advanced tuck",
-                    "4": "2 easy holds"
+                    "4": "4 sets, opening the tuck toward advanced tuck"
                   },
                   "video": "https://www.youtube.com/watch?v=_qNRNyI3qxM"
                 },
