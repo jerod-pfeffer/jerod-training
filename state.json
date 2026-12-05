@@ -87,6 +87,12 @@
         "v": "12kg",
         "r": 7
       }
+    ],
+    "hang|7-second load test": [
+      {
+        "d": "2026-12-05",
+        "v": "body weight"
+      }
     ]
   },
   "skipped": {
