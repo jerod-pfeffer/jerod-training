@@ -841,13 +841,13 @@
     {
       "id": "2026-b2-font",
       "name": "Block 2 · Strength",
-      "tag": "Block 2 of 5 · v15 · Road to Font",
+      "tag": "Block 2 of 5 · v16 · Road to Font",
       "start": "2026-11-30",
       "weeks": [
         {
           "n": 1,
           "label": "Soft start",
-          "focus": "The official start is Saturday, Dec 5. Monday to Friday don't count: skip them or keep them easy. Saturday: the clean & jerk session, light, no hangs. Sunday: easy row and the three stretches. Weigh in Saturday morning; it is Day 1 of the nutrition log. No alcohol from Dec 5 through the trip."
+          "focus": "The official start is Saturday, Dec 5. Monday to Friday don't count: skip them or keep them easy. Saturday: the clean & jerk session, light, no hangs. Sunday: easy row and the three stretches. Weigh in Saturday morning; it is Day 1 of the nutrition log. No alcohol from Dec 5 through the trip, apart from one drink at an occasional special event, counted."
         },
         {
           "n": 2,
@@ -865,7 +865,7 @@
           "focus": "Dec 21–27, a full training week by choice; Thanksgiving was the rest week. Hardest week of the block: Board A 18–20 attempts with the V8 project in them, ~5 lb more on the max hangs if week 3 was clean, RPE 8 ceiling on the barbell. Christmas Day is a row day: take it off. If Christmas Eve's Board B doesn't happen, skip it rather than doubling up. Christmas Eve and Christmas Day at maintenance calories. Sunday: write the hardest send of the block and the 7-day average on the whiteboard."
         }
       ],
-      "intro": "Block 2 of five on the road to Fontainebleau — the strength block. It runs Mon Nov 30 – Sun Dec 27 on the calendar; the official start is Sat Dec 5, and Christmas week is a full training week because Thanksgiving was the rest. Max hangs replace repeaters, weighted pull-ups replace the lock-off ladder, squat and deadlift move to heavier triples, the Olympic lifts start from the floor, and Board B adds power-endurance. Easy rows in the garage replace the runs for the winter. November slipped, and that is fine: this is the fresh start. No alcohol from Dec 5 through the trip, the freezer meals cover lunch, and the deficit restarts at about 500 kcal. Target ≤ 192 by Dec 27. The full plan lives in the Road to Fontainebleau doc.",
+      "intro": "Block 2 of five on the road to Fontainebleau — the strength block. It runs Mon Nov 30 – Sun Dec 27 on the calendar; the official start is Sat Dec 5, and Christmas week is a full training week because Thanksgiving was the rest. Max hangs replace repeaters, weighted pull-ups replace the lock-off ladder, squat and deadlift move to heavier triples, the Olympic lifts start from the floor, and Board B adds power-endurance. Easy rows in the garage replace the runs for the winter. November slipped, and that is fine: this is the fresh start. No alcohol through the trip (one drink at an occasional special event, counted), the freezer meals cover lunch, and the deficit restarts at about 500 kcal. Target ≤ 192 by Dec 27. The full plan lives in the Road to Fontainebleau doc.",
       "rules": [
         "RPE 7 ceiling in weeks 1–3, RPE 8 in week 4. Never grind a rep.",
         "No deload this block: Thanksgiving was the rest week, and the next deload is Block 3's week 4 (Jan 18–24). A tripwire means deload now, not on the calendar: pulley tenderness the morning after twice, bar speed dying two sessions running, or two flat board sessions in a row.",
@@ -874,7 +874,7 @@
         "Board attempts are counted. Sloppy attempts end the session. Full crimp stays off limit attempts.",
         "Power-endurance on incut holds only; drop it at the first complaint from an elbow or pulley.",
         "Four finger days a week is the ceiling. If Thursday fingers feel heavy, Wednesday's hangs were too much — cut them next week before touching the board.",
-        "No alcohol from Dec 5 through the trip.",
+        "No alcohol as the general rule through the trip. The exception: one drink at an occasional special event, never a weekly habit, logged and counted in that day's calories, and best not the night before a board or hang day.",
         "The row is the first thing dropped when fatigue stacks. The stretching block is never dropped."
       ],
       "recovery": [
@@ -1053,7 +1053,7 @@
                 },
                 {
                   "name": "Alcohol",
-                  "detail": "None from Dec 5 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                  "detail": "None as the general rule through the trip. The exception: one drink at an occasional special event, not a weekly schedule, logged and counted inside that day's calories (a 5-oz glass of red is ~125–135 kcal). Best with food and not the night before a board or hang day. NA IPA or sparkling water otherwise."
                 }
               ]
             }
@@ -1199,7 +1199,7 @@
                 },
                 {
                   "name": "Alcohol",
-                  "detail": "None through the trip. Rest days are where the habit used to live; sparkling water or an NA IPA with dinner."
+                  "detail": "None as the general rule through the trip; one drink at an occasional special event is the only exception, logged and counted. Rest days are where the old habit lived; sparkling water or an NA IPA with dinner."
                 }
               ]
             }
@@ -1350,7 +1350,7 @@
                 },
                 {
                   "name": "Alcohol",
-                  "detail": "None from Dec 5 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                  "detail": "None as the general rule through the trip. The exception: one drink at an occasional special event, not a weekly schedule, logged and counted inside that day's calories (a 5-oz glass of red is ~125–135 kcal). Best with food and not the night before a board or hang day. NA IPA or sparkling water otherwise."
                 }
               ]
             }
@@ -1557,7 +1557,7 @@
                 },
                 {
                   "name": "Alcohol",
-                  "detail": "None from Dec 5 through the trip — recommitted after November. NA IPA or sparkling water with dinner. The old three-a-night was the whole deficit and the second half of every night's sleep."
+                  "detail": "None as the general rule through the trip. The exception: one drink at an occasional special event, not a weekly schedule, logged and counted inside that day's calories (a 5-oz glass of red is ~125–135 kcal). Best with food and not the night before a board or hang day. NA IPA or sparkling water otherwise."
                 }
               ]
             }
