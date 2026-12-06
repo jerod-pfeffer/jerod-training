@@ -95,6 +95,12 @@
         "v": "body weight",
         "r": 7
       }
+    ],
+    "liftc|Power clean + jerk": [
+      {
+        "d": "2026-12-05",
+        "v": "115"
+      }
     ]
   },
   "skipped": {
