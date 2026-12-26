@@ -1686,6 +1686,2661 @@
           ]
         }
       }
+    },
+    {
+      "id": "2026-b3-font",
+      "name": "Block 3 · Rebuild",
+      "tag": "Block 3 of 5 · v17 · Road to Font",
+      "start": "2026-12-28",
+      "weeks": [
+        {
+          "n": 1,
+          "label": "Restart",
+          "focus": "Show up, keep it short. Board at your current level, both lifts light and finished in about 35 minutes, three stretches after each row. Food: weigh in every morning and hit 165 g protein. New Year's Day is a row day; take it off if you like and eat at maintenance."
+        },
+        {
+          "n": 2,
+          "label": "Build the habit",
+          "focus": "Same week, slightly more. Lifts reach full length, power-endurance starts with two rounds, and the calorie targets now count along with protein."
+        },
+        {
+          "n": 3,
+          "label": "Full week",
+          "focus": "The hardest week of the block: 18–20 board attempts with a V8 in them, lifts at RPE 7."
+        },
+        {
+          "n": 4,
+          "label": "Lighter week",
+          "focus": "Half the climbing, light lifts, same stretching. Eat about 250 kcal more a day. Write down your hardest send, 7-day average weight and the four mobility baselines."
+        }
+      ],
+      "intro": "The restart. You are already climbing twice a week at V6/V7, so the board carries on from there. Lifting, stretching and food start light and build over three weeks, then a lighter week. Lifting is two main days (Wednesday and Saturday) plus 15–20 minutes after Monday's board. Hangs are once a week, so fingers work three days, not four.",
+      "rules": [
+        "Order of importance each week: two board days, two lifting days, stretching, then rows. If the week shrinks, drop from the end of that list.",
+        "A missed session is gone. Pick up with the next day on the calendar and never double up.",
+        "Bad day? Do the 5-minute version: two stretches, protein, morning weight.",
+        "Leave reps in reserve on every lift. RPE 7 is the ceiling except where a week says 8. Olympic lifts go up only when every rep was fast.",
+        "Finger tender the next morning: no hangs and no limit climbing until it is quiet. Twice in a block: drop the hangs for the block.",
+        "Inner-elbow ache: drop pull-ups first, then power-endurance. Shoulder pinch overhead: stop the overhead lifts. Back tight past a day: skip the next deadlift.",
+        "Two flat board sessions in a row: eat 300 kcal more a day for a week and drop a row."
+      ],
+      "recovery": [
+        "Three meals, 55–65 g protein each. Protein is the number to protect; December averaged about 156 g.",
+        "Weigh daily, judge the 7-day average. Flat for two weeks: 200 kcal off lunch. Falling faster than 1.25 lb a week: add 200 back.",
+        "Sleep 7.5+ hours; no caffeine after about 1 pm.",
+        "Sharp or lingering pain that does not settle in a week is a reason to see someone, not to train around it."
+      ],
+      "tests": [
+        "Hardest send of the block",
+        "7-day average weight: about 191 lb or less, if you start near 195",
+        "Four mobility baselines: toe touch, doorway straight-leg raise, 90/90 sit, board heel height",
+        "Optional: 7-second max hang with the belt"
+      ],
+      "week": [
+        "board_a",
+        "row",
+        "snatch",
+        "board_b",
+        "row",
+        "cj",
+        "row_rest"
+      ],
+      "dayTypes": {
+        "board_a": {
+          "label": "Board A + short lift",
+          "kind": "climb",
+          "sessions": [
+            "tb2a",
+            "lifta"
+          ]
+        },
+        "row": {
+          "label": "Easy row + stretching",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ]
+        },
+        "snatch": {
+          "label": "Hangs + Snatch day",
+          "kind": "lift",
+          "sessions": [
+            "hang",
+            "liftb"
+          ]
+        },
+        "board_b": {
+          "label": "Board B",
+          "kind": "climb",
+          "sessions": [
+            "tb2b"
+          ]
+        },
+        "cj": {
+          "label": "Clean & jerk day",
+          "kind": "lift",
+          "sessions": [
+            "liftc"
+          ]
+        },
+        "row_rest": {
+          "label": "Rest or easy row",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ],
+          "note": "The row is optional on Sunday. Do the stretches either way."
+        }
+      },
+      "sessions": {
+        "tb2a": {
+          "title": "TB2 Session A",
+          "subtitle": "Monday limit · V6–V8",
+          "kind": "climb",
+          "duration": "75–90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Board work",
+                  "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w",
+                  "byWeek": {
+                    "1": "12–15 attempts on 3–4 problems at V6–V7, 3–5 min rest between attempts.",
+                    "2": "15–18 attempts, mostly V7. 3–5 min rest.",
+                    "3": "18–20 attempts: V7s plus up to 5 tries on a V8. 3–5 min rest.",
+                    "4": "6–8 problems at V4–V5, all comfortable. Half session."
+                  }
+                },
+                {
+                  "name": "Stop rule",
+                  "detail": "End the session when attempts get sloppy, even if there are attempts left. Half crimp and open hand only on limit attempts."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "lifta": {
+          "title": "Short lift",
+          "subtitle": "After climbing · press, hamstrings, elbows",
+          "kind": "lift",
+          "duration": "15–20 min",
+          "blocks": [
+            {
+              "title": "Short lift",
+              "items": [
+                {
+                  "name": "Push press",
+                  "detail": "Crisp dip-drive, no grinding lockouts.",
+                  "video": "https://www.youtube.com/watch?v=yklSQG1_Ovc",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×5 @ RPE 6. You logged 95 lb at RPE 7 in October, so start around 75–85.",
+                    "2": "3×5 @ RPE 6–7",
+                    "3": "4×4 @ RPE 7",
+                    "4": "2×3 light"
+                  }
+                },
+                {
+                  "name": "Ring hamstring curls",
+                  "detail": "3–4 s eccentric. The heel-hook engine.",
+                  "video": "https://www.youtube.com/watch?v=0xH1Z4flVOU",
+                  "byWeek": {
+                    "1": "2×6",
+                    "2": "3×6",
+                    "3": "3×8",
+                    "4": "2×6"
+                  }
+                },
+                {
+                  "name": "Ring dips / floor press",
+                  "detail": "Ring dips. Swap to floor press off the platform if a shoulder complains.",
+                  "video": "https://www.youtube.com/watch?v=RFODjZQos8E",
+                  "load": true,
+                  "byWeek": {
+                    "1": "Skip this week",
+                    "2": "2×6",
+                    "3": "3×6–8",
+                    "4": "Skip this week"
+                  }
+                },
+                {
+                  "name": "Reverse wrist curls + light curls",
+                  "sets": "2×15 · 2×12",
+                  "effort": "Light",
+                  "detail": "Elbow insurance, every Monday through the trip.",
+                  "video": "https://www.youtube.com/watch?v=R0c6I3HwT94"
+                }
+              ]
+            }
+          ]
+        },
+        "hang": {
+          "title": "Hangs",
+          "subtitle": "Fresh, before the barbell",
+          "kind": "climb",
+          "duration": "15 min",
+          "blocks": [
+            {
+              "title": "Hangs",
+              "items": [
+                {
+                  "name": "Finger warm-up",
+                  "detail": "5 min easy row, tendon glides, then 3–4 easy hangs on a big edge with feet on a chair, a little more weight on the fingers each time."
+                },
+                {
+                  "name": "7-second max with the belt (optional)",
+                  "sets": "Up to 5 attempts",
+                  "weeks": [
+                    4
+                  ],
+                  "detail": "Only if fingers feel fresh. Nothing in the program depends on it. After the warm-up, 7 s at bodyweight, then add 5–10 lb per attempt with 3 min rest. Stop at the last clean 7 s: no shaking, shrugging or finger creep. If you do it, skip the hang sets below.",
+                  "video": "https://www.youtube.com/watch?v=P6F-vEE0D9w",
+                  "load": true
+                },
+                {
+                  "name": "Max hangs",
+                  "effort": "2–3 s in reserve",
+                  "detail": "20 mm edge, four-finger half crimp, 3 min rest. Stop each hang while you could still hold 2–3 s more. Hang belt weight between the legs, step off a chair, no jumping. Log it as \"BW+5 lb\" so the app can suggest the next load.",
+                  "video": "https://www.youtube.com/watch?v=Diof9qjYIH8",
+                  "load": true,
+                  "byWeek": {
+                    "1": "4 × 7 s at bodyweight",
+                    "2": "5 × 7 s. Bodyweight, or +5 lb on the belt if last week was clean",
+                    "3": "5 × 7 s. Add 5 lb if every hang last week was clean",
+                    "4": "2 × 7 s at bodyweight, easy"
+                  }
+                },
+                {
+                  "name": "Open-hand",
+                  "sets": "2 × 10 s",
+                  "effort": "Bodyweight",
+                  "detail": "Three-finger drag on a 30 mm edge, 2 min rest. Font strength starts here."
+                },
+                {
+                  "name": "Form",
+                  "detail": "Scaps set, elbows soft, hips quiet. A set that ends with finger creep or a shrug is the last set of the day."
+                },
+                {
+                  "name": "Sore next morning?",
+                  "detail": "A finger that is tender to press the next morning means skip next week's hangs and keep the board easy until it is quiet. Sharp pain ends the session."
+                }
+              ]
+            }
+          ]
+        },
+        "liftb": {
+          "title": "Snatch day",
+          "subtitle": "Squat, hinge, trunk",
+          "kind": "lift",
+          "duration": "35–50 min",
+          "blocks": [
+            {
+              "title": "Barbell warm-up",
+              "items": [
+                {
+                  "name": "Dowel / empty-bar pass-throughs",
+                  "sets": "2×10",
+                  "video": "https://www.youtube.com/watch?v=6AZ6lW2TNGM"
+                },
+                {
+                  "name": "Empty-bar overhead squat",
+                  "sets": "2×5",
+                  "detail": "Mobility and assessment in one.",
+                  "video": "https://www.youtube.com/watch?v=m_fvfJi94D8"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power snatch",
+                  "effort": "Bar speed",
+                  "detail": "Every rep fast; a press-out means the weight stays put.",
+                  "video": "https://www.youtube.com/watch?v=ydHHsju1-Nc",
+                  "load": true,
+                  "byWeek": {
+                    "1": "From the hang, empty bar to light. 4×2",
+                    "2": "From the hang, light. 5×2",
+                    "3": "From the floor. 6×2, small add if every rep was fast",
+                    "4": "4×2 light"
+                  }
+                },
+                {
+                  "name": "Back squat",
+                  "detail": "Leave 3–4 good reps in the tank at RPE 6, about 3 at RPE 7.",
+                  "video": "https://www.youtube.com/watch?v=Akd5xmZlsvg",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×5 @ RPE 6",
+                    "2": "4×5 @ RPE 6–7",
+                    "3": "5×3 @ RPE 7",
+                    "4": "2×5 light, about 60%"
+                  }
+                },
+                {
+                  "name": "Romanian deadlift — straps",
+                  "detail": "3-second lowering to your deepest flat-back range.",
+                  "video": "https://www.youtube.com/watch?v=_U9KjljQyd0",
+                  "load": true,
+                  "byWeek": {
+                    "1": "2×5 @ RPE 6",
+                    "2": "3×5 @ RPE 6–7",
+                    "3": "3×5 @ RPE 7",
+                    "4": "2×5 light"
+                  }
+                },
+                {
+                  "name": "Rear-foot-elevated split squat",
+                  "sets": "2×8/leg",
+                  "effort": "Goblet, moderate",
+                  "detail": "Back foot on a box or the bench, front shin vertical. Single-leg strength and the hip-flexor length a high step needs.",
+                  "video": "https://www.youtube.com/watch?v=2C-uNgKwPLE",
+                  "load": true,
+                  "weeks": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "name": "Hollow hold + side plank",
+                  "sets": "2×20 s · 1×30 s/side",
+                  "detail": "Side plank: youtu.be/JFBx8cpLRTw",
+                  "video": "https://www.youtube.com/watch?v=x8xSTaaMmuY"
+                }
+              ]
+            },
+            {
+              "title": "Cooldown (5 min)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "tb2b": {
+          "title": "TB2 Session B",
+          "subtitle": "Thursday volume",
+          "kind": "climb",
+          "duration": "60–90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Volume pyramid",
+              "items": [
+                {
+                  "name": "Pyramid",
+                  "detail": "Rest 2–3 min between problems. Include two or three that need a heel hook.",
+                  "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w",
+                  "byWeek": {
+                    "1": "V4 ×4 · V5 ×3 · V6 ×2",
+                    "2": "V4 ×4 · V5 ×3 · V6 ×2",
+                    "3": "V4 ×4 · V5 ×4 · V6 ×3",
+                    "4": "V3 ×3 · V4 ×3 · V5 ×1, half session"
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Finish",
+              "items": [
+                {
+                  "name": "Power-endurance 3×3",
+                  "detail": "Three problems at V4 back-to-back with no rest, then 3–4 min rest = one round. Incut holds only, never crimps. Drop it the moment an elbow or pulley speaks up.",
+                  "weeks": [
+                    2,
+                    3
+                  ],
+                  "byWeek": {
+                    "1": "",
+                    "2": "2 rounds",
+                    "3": "3 rounds"
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "liftc": {
+          "title": "Clean & jerk day",
+          "subtitle": "Deadlift, pull-ups, trunk",
+          "kind": "lift",
+          "duration": "35–50 min",
+          "blocks": [
+            {
+              "title": "Barbell warm-up",
+              "items": [
+                {
+                  "name": "Pass-throughs",
+                  "sets": "2×10",
+                  "video": "https://www.youtube.com/watch?v=6AZ6lW2TNGM"
+                },
+                {
+                  "name": "Front-rack stretch",
+                  "sets": "2×30 s",
+                  "detail": "Elbows up, bar in the fingertips.",
+                  "video": "https://www.youtube.com/watch?v=RknkVzeNYfs"
+                },
+                {
+                  "name": "Empty-bar jerk drill",
+                  "sets": "2×3",
+                  "detail": "Dip, drive, punch under. Groove the split (or power) jerk before load goes on.",
+                  "video": "https://www.youtube.com/watch?v=2GPA-cjUFnA"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power clean + jerk",
+                  "effort": "Bar speed",
+                  "detail": "Fast elbows, no forward press-out on the jerk. No straps.",
+                  "video": "https://www.youtube.com/watch?v=YG8M_-11C2A",
+                  "load": true,
+                  "byWeek": {
+                    "1": "From the hang, light. 4×(2+1). You logged 115 lb on Dec 5; stay around 85–95",
+                    "2": "From the floor, light. 5×(2+1)",
+                    "3": "From the floor. 6×(2+1), small add if every rep was crisp",
+                    "4": "4×(1+1) light"
+                  }
+                },
+                {
+                  "name": "Deadlift",
+                  "detail": "Crisp off the floor. A deadlift that rounds is a deadlift that stops. Leave 3–4 good reps in the tank at RPE 6, about 3 at RPE 7.",
+                  "video": "https://www.youtube.com/watch?v=E9hLcC8ZrmA",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×4 @ RPE 6",
+                    "2": "3×4 @ RPE 6–7",
+                    "3": "5×3 @ RPE 7",
+                    "4": "2×3 light, about 60%"
+                  }
+                },
+                {
+                  "name": "Weighted pull-ups",
+                  "detail": "Use the belt. Inner-elbow ache means bodyweight only that day.",
+                  "video": "https://www.youtube.com/watch?v=YMczTz-_mvo",
+                  "load": true,
+                  "byWeek": {
+                    "1": "4×4 at bodyweight",
+                    "2": "4×4 at bodyweight + 5 lb",
+                    "3": "5×3–5; add 5 lb when every set hits 5",
+                    "4": "2×4 at bodyweight"
+                  }
+                },
+                {
+                  "name": "Tuck front lever",
+                  "sets": "3×5–8 s",
+                  "detail": "Rings or bar. Scaps depressed, hips at hand height.",
+                  "video": "https://www.youtube.com/watch?v=_qNRNyI3qxM",
+                  "weeks": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "name": "Suitcase carry",
+                  "sets": "2×40 yd/side",
+                  "effort": "Moderate",
+                  "weeks": [
+                    2,
+                    3
+                  ],
+                  "detail": "One heavy bell. Resist the lean, hips level.",
+                  "video": "https://youtu.be/SXf6ePnQMJ8",
+                  "load": true
+                },
+                {
+                  "name": "Ring YTWs",
+                  "sets": "2×10",
+                  "effort": "Light",
+                  "detail": "Shoulder care.",
+                  "video": "https://www.youtube.com/watch?v=bur6Zh3q3jo"
+                }
+              ]
+            },
+            {
+              "title": "Cooldown (5 min)",
+              "items": [
+                {
+                  "name": "90/90 hold",
+                  "sets": "45 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "row": {
+          "title": "Easy row",
+          "subtitle": "In the garage · conversational",
+          "kind": "run",
+          "duration": "20–40 min",
+          "blocks": [
+            {
+              "title": "",
+              "items": [
+                {
+                  "name": "Pace",
+                  "detail": "Genuinely conversational — you could talk in full sentences. Aerobic base, recovery circulation, fat loss, and the warm-up for the flexibility block. Ignore the split; easy is the whole point.",
+                  "byWeek": {
+                    "1": "20 min",
+                    "2": "20–30 min",
+                    "3": "30 min",
+                    "4": "20–30 min"
+                  }
+                },
+                {
+                  "name": "Settings",
+                  "detail": "Stroke rate 18–22 per minute, damper 3–5. A heavier damper loads the back more and the heart less — not what this session is for."
+                },
+                {
+                  "name": "Grip",
+                  "detail": "Hook the handle loosely with the fingers, thumbs relaxed, wrists flat. Never squeeze — the forearms belong to the board."
+                },
+                {
+                  "name": "Stroke",
+                  "detail": "Legs, then lean back slightly, then arms; arms, body, then legs on the way back. Push through the heels, finish with the handle at the lower ribs, shoulders down."
+                },
+                {
+                  "name": "Harder pulls (optional, Fri only)",
+                  "sets": "4–6 × 15 s",
+                  "detail": "At the end of Friday's row, if you feel good: 15 s at rate 26–28 with real power, then 1–2 min easy."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · row or rest day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,200–2,400 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable; skip the rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 2.5 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "flex": {
+          "title": "Stretching",
+          "subtitle": "The same three, same order",
+          "kind": "mobility",
+          "duration": "8–10 min",
+          "blocks": [
+            {
+              "title": "After the row, or any time you are warm",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "60 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "60 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 2×10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "How it works",
+              "items": [
+                {
+                  "name": "Effort",
+                  "detail": "6/10: a clear pull, no shaking, you can talk. A sharp front-of-hip pinch or pain behind the knee ends that stretch for the day."
+                },
+                {
+                  "name": "No time today?",
+                  "detail": "Do the first two stretches for 45 s a side. That is under 5 minutes and it counts."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-b4-font",
+      "name": "Block 4 · Peak board",
+      "tag": "Block 4 of 5 · v17 · Road to Font",
+      "start": "2027-01-25",
+      "weeks": [
+        {
+          "n": 1,
+          "label": "Two limit days",
+          "focus": "Thursday becomes a second limit day. Lifts hold steady and get shorter, so the climbing gets the recovery."
+        },
+        {
+          "n": 2,
+          "label": "Build",
+          "focus": "15 attempts on both board days. Pick one V8 and keep going back to it."
+        },
+        {
+          "n": 3,
+          "label": "Peak",
+          "focus": "The hardest climbing week of the program. If you are tired, cut lifts, not rest between attempts."
+        },
+        {
+          "n": 4,
+          "label": "Lighter week",
+          "focus": "Half the climbing on Monday, then one fresh go at the project on Thursday. Eat about 250 kcal more a day. This ends the weight loss."
+        }
+      ],
+      "intro": "The board comes first. Monday and Thursday are both limit days on V7 and V8 problems, with a V9 only if a V8 has gone. Lifting drops to two short sessions that keep your strength. Last four weeks of the deficit.",
+      "rules": [
+        "Order of importance each week: two board days, two lifting days, stretching, then rows. If the week shrinks, drop from the end of that list.",
+        "A missed session is gone. Pick up with the next day on the calendar and never double up.",
+        "Bad day? Do the 5-minute version: two stretches, protein, morning weight.",
+        "Leave reps in reserve on every lift. RPE 7 is the ceiling except where a week says 8. Olympic lifts go up only when every rep was fast.",
+        "Finger tender the next morning: no hangs and no limit climbing until it is quiet. Twice in a block: drop the hangs for the block.",
+        "Inner-elbow ache: drop pull-ups first, then power-endurance. Shoulder pinch overhead: stop the overhead lifts. Back tight past a day: skip the next deadlift.",
+        "Two flat board sessions in a row: eat 300 kcal more a day for a week and drop a row."
+      ],
+      "recovery": [
+        "Three meals, 55–65 g protein each. Protein is the number to protect; December averaged about 156 g.",
+        "Weigh daily, judge the 7-day average. Flat for two weeks: 200 kcal off lunch. Falling faster than 1.25 lb a week: add 200 back.",
+        "Sleep 7.5+ hours; no caffeine after about 1 pm.",
+        "Sharp or lingering pain that does not settle in a week is a reason to see someone, not to train around it."
+      ],
+      "tests": [
+        "Hardest send of the program so far",
+        "7-day average weight: about 187 lb or less",
+        "Four mobility baselines",
+        "Optional: 7-second max hang with the belt"
+      ],
+      "week": [
+        "board_a",
+        "row",
+        "snatch",
+        "board_b",
+        "row",
+        "pull",
+        "row_rest"
+      ],
+      "dayTypes": {
+        "board_a": {
+          "label": "Board A + short lift",
+          "kind": "climb",
+          "sessions": [
+            "tb2a",
+            "lifta"
+          ]
+        },
+        "row": {
+          "label": "Easy row + stretching",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ]
+        },
+        "snatch": {
+          "label": "Hangs + Snatch day",
+          "kind": "lift",
+          "sessions": [
+            "hang",
+            "liftb"
+          ]
+        },
+        "board_b": {
+          "label": "Board B: limit",
+          "kind": "climb",
+          "sessions": [
+            "tb2b"
+          ]
+        },
+        "pull": {
+          "label": "Clean & jerk + pull day",
+          "kind": "lift",
+          "sessions": [
+            "liftc"
+          ]
+        },
+        "row_rest": {
+          "label": "Rest or easy row",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ],
+          "note": "The row is optional on Sunday. Do the stretches either way."
+        }
+      },
+      "sessions": {
+        "tb2a": {
+          "title": "TB2 Session A",
+          "subtitle": "Monday limit · V7–V8",
+          "kind": "climb",
+          "duration": "75–90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Board work",
+                  "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w",
+                  "byWeek": {
+                    "1": "12–15 attempts: two V7s and a V8 project. 3–5 min rest.",
+                    "2": "15 attempts, at least half on the V8 project.",
+                    "3": "15 attempts on V8, or V9 if a V8 has gone. 5 min rest.",
+                    "4": "6–8 problems at V4–V5. Half session."
+                  }
+                },
+                {
+                  "name": "Stop rule",
+                  "detail": "End the session when attempts get sloppy, even if there are attempts left. Half crimp and open hand only on limit attempts."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "lifta": {
+          "title": "Short lift",
+          "subtitle": "After climbing · press, hamstrings, elbows",
+          "kind": "lift",
+          "duration": "15 min",
+          "blocks": [
+            {
+              "title": "Short lift",
+              "items": [
+                {
+                  "name": "Push press",
+                  "detail": "Crisp dip-drive, no grinding lockouts.",
+                  "video": "https://www.youtube.com/watch?v=yklSQG1_Ovc",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×3 @ RPE 7",
+                    "2": "3×3 @ RPE 7",
+                    "3": "3×3 @ RPE 7",
+                    "4": "2×3 light"
+                  }
+                },
+                {
+                  "name": "Ring hamstring curls",
+                  "detail": "3–4 s eccentric. The heel-hook engine.",
+                  "video": "https://www.youtube.com/watch?v=0xH1Z4flVOU",
+                  "byWeek": {
+                    "1": "3×8",
+                    "2": "3×8",
+                    "3": "2×8",
+                    "4": "2×6"
+                  }
+                },
+                {
+                  "name": "Reverse wrist curls + light curls",
+                  "sets": "2×15 · 2×12",
+                  "effort": "Light",
+                  "detail": "Elbow insurance, every Monday through the trip.",
+                  "video": "https://www.youtube.com/watch?v=R0c6I3HwT94"
+                }
+              ]
+            }
+          ]
+        },
+        "hang": {
+          "title": "Hangs",
+          "subtitle": "Fresh, before the barbell",
+          "kind": "climb",
+          "duration": "15 min",
+          "blocks": [
+            {
+              "title": "Hangs",
+              "items": [
+                {
+                  "name": "Finger warm-up",
+                  "detail": "5 min easy row, tendon glides, then 3–4 easy hangs on a big edge with feet on a chair, a little more weight on the fingers each time."
+                },
+                {
+                  "name": "7-second max with the belt (optional)",
+                  "sets": "Up to 5 attempts",
+                  "weeks": [
+                    4
+                  ],
+                  "detail": "Only if fingers feel fresh. Nothing in the program depends on it. After the warm-up, 7 s at bodyweight, then add 5–10 lb per attempt with 3 min rest. Stop at the last clean 7 s: no shaking, shrugging or finger creep. If you do it, skip the hang sets below.",
+                  "video": "https://www.youtube.com/watch?v=P6F-vEE0D9w",
+                  "load": true
+                },
+                {
+                  "name": "Max hangs",
+                  "effort": "2–3 s in reserve",
+                  "detail": "20 mm edge, four-finger half crimp, 3 min rest. Stop each hang while you could still hold 2–3 s more. Hang belt weight between the legs, step off a chair, no jumping. Log it as \"BW+5 lb\" so the app can suggest the next load.",
+                  "video": "https://www.youtube.com/watch?v=Diof9qjYIH8",
+                  "load": true,
+                  "byWeek": {
+                    "1": "5 × 7 s at your best clean Block 3 load",
+                    "2": "5 × 7 s. Add 5 lb if every hang last week was clean",
+                    "3": "4 × 7 s, same load",
+                    "4": "2 × 7 s at bodyweight, easy"
+                  }
+                },
+                {
+                  "name": "Open-hand",
+                  "sets": "2 × 10 s",
+                  "effort": "Bodyweight",
+                  "detail": "Three-finger drag on a 30 mm edge, 2 min rest. Font strength starts here."
+                },
+                {
+                  "name": "Form",
+                  "detail": "Scaps set, elbows soft, hips quiet. A set that ends with finger creep or a shrug is the last set of the day."
+                },
+                {
+                  "name": "Sore next morning?",
+                  "detail": "A finger that is tender to press the next morning means skip next week's hangs and keep the board easy until it is quiet. Sharp pain ends the session."
+                }
+              ]
+            }
+          ]
+        },
+        "liftb": {
+          "title": "Snatch day",
+          "subtitle": "Short · snatch and squat",
+          "kind": "lift",
+          "duration": "30–35 min",
+          "blocks": [
+            {
+              "title": "Barbell warm-up",
+              "items": [
+                {
+                  "name": "Dowel / empty-bar pass-throughs",
+                  "sets": "2×10",
+                  "video": "https://www.youtube.com/watch?v=6AZ6lW2TNGM"
+                },
+                {
+                  "name": "Empty-bar overhead squat",
+                  "sets": "2×5",
+                  "detail": "Mobility and assessment in one.",
+                  "video": "https://www.youtube.com/watch?v=m_fvfJi94D8"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power snatch",
+                  "effort": "Bar speed",
+                  "detail": "Moderate and fast. Technique, not a test.",
+                  "video": "https://www.youtube.com/watch?v=ydHHsju1-Nc",
+                  "load": true,
+                  "byWeek": {
+                    "1": "4×2",
+                    "2": "4×2",
+                    "3": "4×2",
+                    "4": "3×2 light"
+                  }
+                },
+                {
+                  "name": "Back squat",
+                  "detail": "Leave 3–4 good reps in the tank at RPE 6, about 3 at RPE 7.",
+                  "video": "https://www.youtube.com/watch?v=Akd5xmZlsvg",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×3 @ RPE 7",
+                    "2": "3×3 @ RPE 7",
+                    "3": "3×3 @ RPE 7, same load",
+                    "4": "2×3 light"
+                  }
+                },
+                {
+                  "name": "Kettlebell swings",
+                  "sets": "2×10",
+                  "effort": "Crisp",
+                  "detail": "Hips snap, arms relax. Hook the handle loosely.",
+                  "video": "https://www.youtube.com/watch?v=S27tbl_yP3E",
+                  "load": true
+                },
+                {
+                  "name": "Hollow hold + side plank",
+                  "sets": "2×25 s · 1×40 s/side",
+                  "detail": "Side plank: youtu.be/JFBx8cpLRTw",
+                  "video": "https://www.youtube.com/watch?v=x8xSTaaMmuY"
+                }
+              ]
+            },
+            {
+              "title": "Cooldown (5 min)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "tb2b": {
+          "title": "TB2 Session B",
+          "subtitle": "Thursday limit · a different style from Monday",
+          "kind": "climb",
+          "duration": "75–90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Board work",
+                  "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w",
+                  "byWeek": {
+                    "1": "12 attempts on V7–V8 problems that do not suit you. 3–5 min rest.",
+                    "2": "15 attempts. Same problems as last week, plus one new one.",
+                    "3": "15 attempts. 5 min rest.",
+                    "4": "Warm up fully, then up to 8 fresh attempts on your best project."
+                  },
+                  "detail": "Stop early if fingers still feel heavy from Wednesday, and take a set off next week's hangs."
+                },
+                {
+                  "name": "Stop rule",
+                  "detail": "End the session when attempts get sloppy, even if there are attempts left. Half crimp and open hand only on limit attempts."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "liftc": {
+          "title": "Clean & jerk + pull",
+          "subtitle": "Short · no hangs",
+          "kind": "lift",
+          "duration": "30–35 min",
+          "blocks": [
+            {
+              "title": "Barbell warm-up",
+              "items": [
+                {
+                  "name": "Pass-throughs",
+                  "sets": "2×10",
+                  "video": "https://www.youtube.com/watch?v=6AZ6lW2TNGM"
+                },
+                {
+                  "name": "Front-rack stretch",
+                  "sets": "2×30 s",
+                  "detail": "Elbows up, bar in the fingertips.",
+                  "video": "https://www.youtube.com/watch?v=RknkVzeNYfs"
+                },
+                {
+                  "name": "Empty-bar jerk drill",
+                  "sets": "2×3",
+                  "detail": "Dip, drive, punch under. Groove the split (or power) jerk before load goes on.",
+                  "video": "https://www.youtube.com/watch?v=2GPA-cjUFnA"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power clean + jerk",
+                  "effort": "Bar speed",
+                  "detail": "Moderate and fast.",
+                  "video": "https://www.youtube.com/watch?v=YG8M_-11C2A",
+                  "load": true,
+                  "byWeek": {
+                    "1": "4×(1+1)",
+                    "2": "4×(1+1)",
+                    "3": "4×(1+1)",
+                    "4": "3×(1+1) light"
+                  }
+                },
+                {
+                  "name": "Weighted pull-ups",
+                  "detail": "Use the belt at your Block 3 load. Inner-elbow ache means bodyweight only that day.",
+                  "video": "https://www.youtube.com/watch?v=YMczTz-_mvo",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×3",
+                    "2": "3×3",
+                    "3": "3×3",
+                    "4": "2×3 at bodyweight"
+                  }
+                },
+                {
+                  "name": "Tuck front lever",
+                  "sets": "3×5–8 s",
+                  "detail": "Rings or bar. Scaps depressed, hips at hand height.",
+                  "video": "https://www.youtube.com/watch?v=_qNRNyI3qxM",
+                  "weeks": [
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "name": "Suitcase carry",
+                  "sets": "2×40 yd/side",
+                  "effort": "Moderate",
+                  "detail": "One heavy bell. Resist the lean, hips level.",
+                  "video": "https://youtu.be/SXf6ePnQMJ8",
+                  "load": true
+                },
+                {
+                  "name": "Ring YTWs",
+                  "sets": "2×10",
+                  "effort": "Light",
+                  "detail": "Shoulder care.",
+                  "video": "https://www.youtube.com/watch?v=bur6Zh3q3jo"
+                }
+              ]
+            },
+            {
+              "title": "Cooldown (5 min)",
+              "items": [
+                {
+                  "name": "90/90 hold",
+                  "sets": "45 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,400–2,600 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "row": {
+          "title": "Easy row",
+          "subtitle": "In the garage · conversational",
+          "kind": "run",
+          "duration": "20–40 min",
+          "blocks": [
+            {
+              "title": "",
+              "items": [
+                {
+                  "name": "Pace",
+                  "detail": "Genuinely conversational — you could talk in full sentences. Aerobic base, recovery circulation, fat loss, and the warm-up for the flexibility block. Ignore the split; easy is the whole point.",
+                  "byWeek": {
+                    "1": "30 min",
+                    "2": "30 min",
+                    "3": "20–30 min",
+                    "4": "20–30 min"
+                  }
+                },
+                {
+                  "name": "Settings",
+                  "detail": "Stroke rate 18–22 per minute, damper 3–5. A heavier damper loads the back more and the heart less — not what this session is for."
+                },
+                {
+                  "name": "Grip",
+                  "detail": "Hook the handle loosely with the fingers, thumbs relaxed, wrists flat. Never squeeze — the forearms belong to the board."
+                },
+                {
+                  "name": "Stroke",
+                  "detail": "Legs, then lean back slightly, then arms; arms, body, then legs on the way back. Push through the heels, finish with the handle at the lower ribs, shoulders down."
+                },
+                {
+                  "name": "Harder pulls (optional, Fri only)",
+                  "sets": "4–6 × 15 s",
+                  "detail": "At the end of Friday's row, if you feel good: 15 s at rate 26–28 with real power, then 1–2 min easy."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · row or rest day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,200–2,400 kcal · 165–190 g protein in three meals of 55–65 g. If only one number gets hit today, make it protein. Weigh in the morning and judge the 7-day average."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable; skip the rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 2.5 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "flex": {
+          "title": "Stretching",
+          "subtitle": "The same three, same order, plus two when ready",
+          "kind": "mobility",
+          "duration": "10–13 min",
+          "blocks": [
+            {
+              "title": "After the row, or any time you are warm",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "60 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "60 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 2×10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                },
+                {
+                  "name": "Frog stretch",
+                  "sets": "60 s rocking + 30 s still",
+                  "detail": "Only if the first three feel automatic. Knees wide, feet turned out, forearms on the floor. Rock the hips back toward the heels and forward again.",
+                  "video": "https://www.youtube.com/shorts/-SJ1pnldEGU"
+                },
+                {
+                  "name": "Hands-free 90/90 switches",
+                  "sets": "5 slow",
+                  "detail": "Only if the first three feel automatic. From the 90/90, swing the knees across to the other side without using your hands. Hands down is fine until it is smooth.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "How it works",
+              "items": [
+                {
+                  "name": "Effort",
+                  "detail": "6/10: a clear pull, no shaking, you can talk. A sharp front-of-hip pinch or pain behind the knee ends that stretch for the day."
+                },
+                {
+                  "name": "No time today?",
+                  "detail": "Do the first two stretches for 45 s a side. That is under 5 minutes and it counts."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-b5-font",
+      "name": "Block 5 · Font prep",
+      "tag": "Block 5 of 5 · v17 · Road to Font",
+      "start": "2027-02-22",
+      "weeks": [
+        {
+          "n": 1,
+          "label": "Slopers and volume",
+          "focus": "Climb like Fontainebleau: open hands, high steps, heel hooks, lots of problems. Food goes up to maintenance today."
+        },
+        {
+          "n": 2,
+          "label": "Biggest volume",
+          "focus": "Up to 30 problems on Thursday. After this the work is done and the taper starts."
+        }
+      ],
+      "intro": "Two weeks to turn board strength into Font climbing. Fontainebleau is slopers, compression, friction and high steps, on problems of every angle, climbed in volume. One lift a week and eating at maintenance. If you can get to the Jackson gym or real rock, use it for the Thursday session.",
+      "rules": [
+        "Order of importance each week: two board days, two lifting days, stretching, then rows. If the week shrinks, drop from the end of that list.",
+        "A missed session is gone. Pick up with the next day on the calendar and never double up.",
+        "Bad day? Do the 5-minute version: two stretches, protein, morning weight.",
+        "No new exercises, no new stretches, no grinding a project for skin you need in March.",
+        "Finger tender the next morning: no hangs and no limit climbing until it is quiet. Twice in a block: drop the hangs for the block.",
+        "Inner-elbow ache: drop pull-ups first, then power-endurance. Shoulder pinch overhead: stop the overhead lifts. Back tight past a day: skip the next deadlift."
+      ],
+      "recovery": [
+        "Eat at maintenance from Feb 22: 2,700–2,900 kcal on training days, 2,500–2,700 on the others. Protein stays at 165–190 g.",
+        "Sand calluses flat after every board day. A split tip ends the session.",
+        "Sleep 7.5+ hours."
+      ],
+      "tests": [
+        "Hardest send of the program",
+        "7-day average weight, now holding steady"
+      ],
+      "week": [
+        "board_a",
+        "row",
+        "full",
+        "board_b",
+        "row",
+        "row_rest",
+        "row_rest"
+      ],
+      "dayTypes": {
+        "board_a": {
+          "label": "Board A: slopers",
+          "kind": "climb",
+          "sessions": [
+            "tb2a"
+          ]
+        },
+        "row": {
+          "label": "Easy row + stretching",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ]
+        },
+        "full": {
+          "label": "Open-hand hangs + one lift",
+          "kind": "lift",
+          "sessions": [
+            "hang",
+            "liftb"
+          ]
+        },
+        "board_b": {
+          "label": "Font volume",
+          "kind": "climb",
+          "sessions": [
+            "tb2b"
+          ]
+        },
+        "row_rest": {
+          "label": "Rest or easy row",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ],
+          "note": "Rest is the better choice if you feel worn. Do the stretches either way."
+        }
+      },
+      "sessions": {
+        "tb2a": {
+          "title": "TB2 Session A",
+          "subtitle": "Monday limit · open-hand and slopers",
+          "kind": "climb",
+          "duration": "75–90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Board work",
+                  "video": "https://www.youtube.com/watch?v=VbxaqNtFY7w",
+                  "byWeek": {
+                    "1": "12 attempts at V7–V8 on the most sloping, open-hand holds you can find. 5 min rest.",
+                    "2": "10–12 attempts, same style. Last hard limit day."
+                  }
+                },
+                {
+                  "name": "Stop rule",
+                  "detail": "End the session when attempts get sloppy, even if there are attempts left. Half crimp and open hand only on limit attempts."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,700–2,900 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "hang": {
+          "title": "Open-hand hangs",
+          "subtitle": "Font finger strength",
+          "kind": "climb",
+          "duration": "15 min",
+          "blocks": [
+            {
+              "title": "Hangs",
+              "items": [
+                {
+                  "name": "Finger warm-up",
+                  "detail": "5 min easy row, tendon glides, then 3–4 easy hangs on a big edge with feet on a chair, a little more weight on the fingers each time."
+                },
+                {
+                  "name": "Open-hand",
+                  "effort": "Bodyweight",
+                  "detail": "Three-finger drag on a 30 mm edge or a sloper, 2–3 min rest. Leave a few seconds in reserve. No half-crimp hangs from here.",
+                  "byWeek": {
+                    "1": "4 × 10 s at bodyweight",
+                    "2": "3 × 10 s at bodyweight, easy"
+                  }
+                },
+                {
+                  "name": "Form",
+                  "detail": "Scaps set, elbows soft, hips quiet. A set that ends with finger creep or a shrug is the last set of the day."
+                }
+              ]
+            }
+          ]
+        },
+        "liftb": {
+          "title": "Full-body lift",
+          "subtitle": "The only lift of the week",
+          "kind": "lift",
+          "duration": "30 min",
+          "blocks": [
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power snatch",
+                  "effort": "Bar speed",
+                  "detail": "Light and fast.",
+                  "video": "https://www.youtube.com/watch?v=ydHHsju1-Nc",
+                  "load": true,
+                  "byWeek": {
+                    "1": "4×2",
+                    "2": "3×2"
+                  }
+                },
+                {
+                  "name": "Back squat",
+                  "detail": "Well short of hard.",
+                  "video": "https://www.youtube.com/watch?v=Akd5xmZlsvg",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×3 @ RPE 6",
+                    "2": "2×3 light"
+                  }
+                },
+                {
+                  "name": "Weighted pull-ups",
+                  "detail": "Bodyweight is fine.",
+                  "video": "https://www.youtube.com/watch?v=YMczTz-_mvo",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×4",
+                    "2": "2×4"
+                  }
+                },
+                {
+                  "name": "Ring hamstring curls",
+                  "sets": "2×8",
+                  "detail": "3–4 s eccentric. The heel-hook engine.",
+                  "video": "https://www.youtube.com/watch?v=0xH1Z4flVOU"
+                }
+              ]
+            },
+            {
+              "title": "Cooldown (5 min)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,700–2,900 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "tb2b": {
+          "title": "Font volume",
+          "subtitle": "Many problems, short rests",
+          "kind": "climb",
+          "duration": "90 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Volume",
+              "items": [
+                {
+                  "name": "Problems",
+                  "byWeek": {
+                    "1": "20–25 problems, V3–V6",
+                    "2": "25–30 problems, V3–V6"
+                  },
+                  "detail": "About 2 min rest. Favor slopers, high steps, heel hooks and compression. Mostly things you send in a try or two."
+                },
+                {
+                  "name": "Skin",
+                  "detail": "Stop at the first hot spot or split. File calluses afterward."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,700–2,900 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "row": {
+          "title": "Easy row",
+          "subtitle": "In the garage · conversational",
+          "kind": "run",
+          "duration": "20–40 min",
+          "blocks": [
+            {
+              "title": "",
+              "items": [
+                {
+                  "name": "Pace",
+                  "detail": "Genuinely conversational — you could talk in full sentences. Aerobic base, recovery circulation, fat loss, and the warm-up for the flexibility block. Ignore the split; easy is the whole point.",
+                  "byWeek": {
+                    "1": "20–30 min",
+                    "2": "20 min"
+                  }
+                },
+                {
+                  "name": "Settings",
+                  "detail": "Stroke rate 18–22 per minute, damper 3–5. A heavier damper loads the back more and the heart less — not what this session is for."
+                },
+                {
+                  "name": "Grip",
+                  "detail": "Hook the handle loosely with the fingers, thumbs relaxed, wrists flat. Never squeeze — the forearms belong to the board."
+                },
+                {
+                  "name": "Stroke",
+                  "detail": "Legs, then lean back slightly, then arms; arms, body, then legs on the way back. Push through the heels, finish with the handle at the lower ribs, shoulders down."
+                },
+                {
+                  "name": "Harder pulls (optional, Fri only)",
+                  "sets": "4–6 × 15 s",
+                  "detail": "At the end of Friday's row, if you feel good: 15 s at rate 26–28 with real power, then 1–2 min easy."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · row or rest day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,500–2,700 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and rice if hungry."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 2.5 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "flex": {
+          "title": "Stretching",
+          "subtitle": "The same three, same order, plus two when ready",
+          "kind": "mobility",
+          "duration": "10–13 min",
+          "blocks": [
+            {
+              "title": "After the row, or any time you are warm",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "60 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "60 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 2×10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                },
+                {
+                  "name": "Frog stretch",
+                  "sets": "60 s rocking + 30 s still",
+                  "detail": "Only if the first three feel automatic. Knees wide, feet turned out, forearms on the floor. Rock the hips back toward the heels and forward again.",
+                  "video": "https://www.youtube.com/shorts/-SJ1pnldEGU"
+                },
+                {
+                  "name": "Hands-free 90/90 switches",
+                  "sets": "5 slow",
+                  "detail": "Only if the first three feel automatic. From the 90/90, swing the knees across to the other side without using your hands. Hands down is fine until it is smooth.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "How it works",
+              "items": [
+                {
+                  "name": "Effort",
+                  "detail": "6/10: a clear pull, no shaking, you can talk. A sharp front-of-hip pinch or pain behind the knee ends that stretch for the day."
+                },
+                {
+                  "name": "No time today?",
+                  "detail": "Do the first two stretches for 45 s a side. That is under 5 minutes and it counts."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-taper-font",
+      "name": "Taper",
+      "tag": "Taper · v17 · Road to Font",
+      "start": "2027-03-08",
+      "weeks": [
+        {
+          "n": 1,
+          "label": "Freshen up",
+          "focus": "Two short, comfortable board sessions and one light lift. You should feel a bit restless; that is the point."
+        }
+      ],
+      "intro": "No strength is gained this close to the trip. Climb enough to stay sharp, sleep, and let skin and fingers recover.",
+      "rules": [
+        "No limit attempts and no hangs.",
+        "Finish every session wanting more.",
+        "If anything hurts, rest it. Nothing here is worth protecting more than the trip."
+      ],
+      "recovery": [
+        "Maintenance: 2,700–2,900 kcal on training days, 2,500–2,700 on the others.",
+        "Sand calluses flat; moisturize at night."
+      ],
+      "tests": [],
+      "week": [
+        "board",
+        "row",
+        "lift",
+        "board",
+        "rest",
+        "row",
+        "rest"
+      ],
+      "dayTypes": {
+        "board": {
+          "label": "Short board session",
+          "kind": "climb",
+          "sessions": [
+            "tb2a"
+          ]
+        },
+        "row": {
+          "label": "Easy row + stretching",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ]
+        },
+        "lift": {
+          "label": "Last light lift",
+          "kind": "lift",
+          "sessions": [
+            "liftb"
+          ]
+        },
+        "rest": {
+          "label": "Rest + stretching",
+          "kind": "rest",
+          "sessions": [
+            "flex"
+          ]
+        }
+      },
+      "sessions": {
+        "tb2a": {
+          "title": "Short board session",
+          "subtitle": "Comfortable · V3–V6",
+          "kind": "climb",
+          "duration": "45–60 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Easy-moderate problems",
+                  "detail": "12–15 problems at V3–V5, up to three at V6. 3 min rest, nothing you have to fight for."
+                },
+                {
+                  "name": "Skin",
+                  "detail": "Stop while your skin still feels good."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,700–2,900 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "liftb": {
+          "title": "Last light lift",
+          "subtitle": "Light and fast, then done until after the trip",
+          "kind": "lift",
+          "duration": "25 min",
+          "blocks": [
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Power snatch",
+                  "effort": "Bar speed",
+                  "detail": "Light and fast.",
+                  "video": "https://www.youtube.com/watch?v=ydHHsju1-Nc",
+                  "load": true,
+                  "byWeek": {
+                    "1": "3×2 light"
+                  }
+                },
+                {
+                  "name": "Back squat",
+                  "detail": "Well short of hard.",
+                  "video": "https://www.youtube.com/watch?v=Akd5xmZlsvg",
+                  "load": true,
+                  "byWeek": {
+                    "1": "2×3 light"
+                  }
+                },
+                {
+                  "name": "Weighted pull-ups",
+                  "detail": "Bodyweight is fine.",
+                  "video": "https://www.youtube.com/watch?v=YMczTz-_mvo",
+                  "load": true,
+                  "byWeek": {
+                    "1": "2×4 at bodyweight"
+                  }
+                },
+                {
+                  "name": "Ring hamstring curls",
+                  "sets": "2×8",
+                  "detail": "3–4 s eccentric. The heel-hook engine.",
+                  "video": "https://www.youtube.com/watch?v=0xH1Z4flVOU"
+                }
+              ]
+            }
+          ]
+        },
+        "row": {
+          "title": "Easy row",
+          "subtitle": "In the garage · conversational",
+          "kind": "run",
+          "duration": "20–40 min",
+          "blocks": [
+            {
+              "title": "",
+              "items": [
+                {
+                  "name": "Pace",
+                  "detail": "Genuinely conversational — you could talk in full sentences. Aerobic base, recovery circulation, fat loss, and the warm-up for the flexibility block. Ignore the split; easy is the whole point.",
+                  "byWeek": {
+                    "1": "20 min"
+                  }
+                },
+                {
+                  "name": "Settings",
+                  "detail": "Stroke rate 18–22 per minute, damper 3–5. A heavier damper loads the back more and the heart less — not what this session is for."
+                },
+                {
+                  "name": "Grip",
+                  "detail": "Hook the handle loosely with the fingers, thumbs relaxed, wrists flat. Never squeeze — the forearms belong to the board."
+                },
+                {
+                  "name": "Stroke",
+                  "detail": "Legs, then lean back slightly, then arms; arms, body, then legs on the way back. Push through the heels, finish with the handle at the lower ribs, shoulders down."
+                },
+                {
+                  "name": "Harder pulls (optional, Fri only)",
+                  "sets": "4–6 × 15 s",
+                  "detail": "At the end of Friday's row, if you feel good: 15 s at rate 26–28 with real power, then 1–2 min easy."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · row or rest day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,500–2,700 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and rice if hungry."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 2.5 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "flex": {
+          "title": "Stretching",
+          "subtitle": "The same three, same order",
+          "kind": "mobility",
+          "duration": "8–10 min",
+          "blocks": [
+            {
+              "title": "After the row, or any time you are warm",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "45 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 2×10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "How it works",
+              "items": [
+                {
+                  "name": "Effort",
+                  "detail": "6/10: a clear pull, no shaking, you can talk. A sharp front-of-hip pinch or pain behind the knee ends that stretch for the day."
+                },
+                {
+                  "name": "No time today?",
+                  "detail": "Do the first two stretches for 45 s a side. That is under 5 minutes and it counts."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-travel-font",
+      "name": "Travel week",
+      "tag": "Fly Fri Mar 19 · v17 · Road to Font",
+      "start": "2027-03-15",
+      "weeks": [
+        {
+          "n": 1,
+          "label": "Go",
+          "focus": "One short session Monday, then rest. Leave Friday, March 19. Have a great trip."
+        }
+      ],
+      "intro": "One short climb Monday, then rest, stretch, pack and leave Friday.",
+      "rules": [
+        "No lifting, no hangs, no hard climbing after Monday."
+      ],
+      "recovery": [
+        "Eat at maintenance with more carbs Tuesday to Thursday (rice, potatoes, oats).",
+        "On the journey: walk every couple of hours and do the hip flexor stretch when you land."
+      ],
+      "tests": [],
+      "week": [
+        "board",
+        "row",
+        "stretch",
+        "stretch",
+        "trip",
+        "trip",
+        "trip"
+      ],
+      "dayTypes": {
+        "board": {
+          "label": "Last short board session",
+          "kind": "climb",
+          "sessions": [
+            "tb2a"
+          ]
+        },
+        "row": {
+          "label": "Easy row + stretching",
+          "kind": "run",
+          "sessions": [
+            "row",
+            "flex"
+          ]
+        },
+        "stretch": {
+          "label": "Rest, stretch, pack",
+          "kind": "rest",
+          "sessions": [
+            "flex"
+          ]
+        },
+        "trip": {
+          "label": "Fontainebleau trip",
+          "kind": "rest",
+          "sessions": []
+        }
+      },
+      "sessions": {
+        "tb2a": {
+          "title": "Short board session",
+          "subtitle": "Easy · V2–V5",
+          "kind": "climb",
+          "duration": "45–60 min",
+          "blocks": [
+            {
+              "title": "Warm-up (25 min)",
+              "items": [
+                {
+                  "name": "RowErg",
+                  "detail": "5 min easy."
+                },
+                {
+                  "name": "Shoulders, wrists, fingers",
+                  "detail": "Band pull-aparts ×15, arm and wrist circles, finger pumps (tendon glides), gentle flexor and extensor stretches. Band pull-aparts: youtu.be/Xg58d9lDWME · full 10-min warm-up: youtu.be/T_-kvmqCzbs",
+                  "video": "https://www.youtube.com/watch?v=w239E52kceg"
+                },
+                {
+                  "name": "Dynamic hips (~3 min)",
+                  "detail": "Leg swings front-to-back and side-to-side ×10/leg · goblet squat pry 60 s: light kettlebell at your chest, sit to the bottom, push the knees out with your elbows, shift side to side. Movement only, no long holds before hard climbing.",
+                  "video": "https://www.youtube.com/watch?v=aEbQO49ru4Q"
+                },
+                {
+                  "name": "On the board",
+                  "detail": "3–4 easy jug problems (V0–V1), then a V2 → V3 → V4 mini-pyramid. Open-hand first. Movement reference (deadpointing): linked.",
+                  "video": "https://www.youtube.com/watch?v=g4E748X07dQ"
+                }
+              ]
+            },
+            {
+              "title": "Main",
+              "items": [
+                {
+                  "name": "Easy-moderate problems",
+                  "detail": "10–12 problems at V2–V5. Done in under an hour, skin intact."
+                },
+                {
+                  "name": "Skin",
+                  "detail": "Stop while your skin still feels good."
+                }
+              ]
+            },
+            {
+              "title": "Post-session (5 min, warm)",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "30 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                }
+              ]
+            },
+            {
+              "title": "Fuel · training day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,700–2,900 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Before a board session",
+                  "detail": "60–90 min before: 300 g Greek yogurt, blueberries, and two bananas (or one banana plus 40 g oats), about 60–80 g of carbs. Orange juice to sip during. Flat board sessions in December came after a 30 g carb breakfast."
+                },
+                {
+                  "name": "After",
+                  "detail": "A meal or shake within the hour, 40 g+ protein."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and a rice block."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 3 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "row": {
+          "title": "Easy row",
+          "subtitle": "In the garage · conversational",
+          "kind": "run",
+          "duration": "20–40 min",
+          "blocks": [
+            {
+              "title": "",
+              "items": [
+                {
+                  "name": "Pace",
+                  "detail": "Genuinely conversational — you could talk in full sentences. Aerobic base, recovery circulation, fat loss, and the warm-up for the flexibility block. Ignore the split; easy is the whole point.",
+                  "byWeek": {
+                    "1": "20 min"
+                  }
+                },
+                {
+                  "name": "Settings",
+                  "detail": "Stroke rate 18–22 per minute, damper 3–5. A heavier damper loads the back more and the heart less — not what this session is for."
+                },
+                {
+                  "name": "Grip",
+                  "detail": "Hook the handle loosely with the fingers, thumbs relaxed, wrists flat. Never squeeze — the forearms belong to the board."
+                },
+                {
+                  "name": "Stroke",
+                  "detail": "Legs, then lean back slightly, then arms; arms, body, then legs on the way back. Push through the heels, finish with the handle at the lower ribs, shoulders down."
+                },
+                {
+                  "name": "Harder pulls (optional, Fri only)",
+                  "sets": "4–6 × 15 s",
+                  "detail": "At the end of Friday's row, if you feel good: 15 s at rate 26–28 with real power, then 1–2 min easy."
+                }
+              ]
+            },
+            {
+              "title": "Fuel · row or rest day",
+              "items": [
+                {
+                  "name": "Daily target",
+                  "detail": "2,500–2,700 kcal · 165–190 g protein. Maintenance now: the weight loss is finished, eat for the climbing. Extra food goes to carbs around board days."
+                },
+                {
+                  "name": "Lunch",
+                  "detail": "55–65 g protein first. A freezer block (chili, curry, ragù) with a green vegetable and rice if hungry."
+                },
+                {
+                  "name": "Water",
+                  "detail": "About 2.5 L, coffee included. 5 g creatine daily, vitamin D with lunch."
+                },
+                {
+                  "name": "Alcohol",
+                  "detail": "None through the trip, apart from one drink at an occasional special event, logged and never the night before a board or hang day."
+                }
+              ]
+            }
+          ]
+        },
+        "flex": {
+          "title": "Stretching",
+          "subtitle": "The same three, same order",
+          "kind": "mobility",
+          "duration": "8–10 min",
+          "blocks": [
+            {
+              "title": "After the row, or any time you are warm",
+              "items": [
+                {
+                  "name": "Half-kneeling hip flexor stretch",
+                  "sets": "45 s/side",
+                  "detail": "Knee on the crash pad, back foot flat on the floor, front foot well forward. Tuck the tailbone, squeeze the back glute, then shift forward an inch. The stretch is in the front of the back hip, not the knee.",
+                  "video": "https://theprehabguys.com/vimeo-video/half-kneeling-hip-flexor-stretch/"
+                },
+                {
+                  "name": "90/90 hold",
+                  "sets": "45 s/side",
+                  "detail": "Sit on the floor. Front leg bent 90° in front of you, shin across your body; back leg bent 90° out to the side. Sit tall (hands on the floor behind you is fine), then lean your chest toward the front shin until you feel the outside of that hip. Change sides any way you like.",
+                  "video": "https://www.youtube.com/watch?v=t4Zz6-aG8Iw"
+                },
+                {
+                  "name": "Forward fold + elephant walks",
+                  "sets": "30 s + 2×10/leg",
+                  "detail": "Feet hip-width, knees soft, hang in a forward fold for 30 s. Then hands on the floor (or a box), straighten one leg and push that heel down while the other knee bends; alternate, slowly. The toe-touch and straight-leg-raise baselines live here.",
+                  "video": "https://www.youtube.com/watch?v=KOm6UgF-yfo"
+                }
+              ]
+            },
+            {
+              "title": "How it works",
+              "items": [
+                {
+                  "name": "Effort",
+                  "detail": "6/10: a clear pull, no shaking, you can talk. A sharp front-of-hip pinch or pain behind the knee ends that stretch for the day."
+                },
+                {
+                  "name": "No time today?",
+                  "detail": "Do the first two stretches for 45 s a side. That is under 5 minutes and it counts."
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }
